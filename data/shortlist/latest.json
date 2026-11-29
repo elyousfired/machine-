@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-11-29T08:46:00Z",
+ "generated_at": "2026-11-29T17:50:34Z",
  "stats": {
-  "pools": 346,
-  "new": 1040,
-  "market_pass": 9,
-  "shortlisted": 5,
-  "young_rechecked": 793,
-  "young_promoted": 0,
+  "pools": 359,
+  "new": 1201,
+  "market_pass": 7,
+  "shortlisted": 1,
+  "young_rechecked": 947,
+  "young_promoted": 1,
   "networks": 221,
-  "networks_scanned": 30,
-  "sinks_noise_dropped": 17,
-  "sinks_checked": 283,
-  "new_sinks": 8,
+  "networks_scanned": 31,
+  "sinks_noise_dropped": 18,
+  "sinks_checked": 303,
+  "new_sinks": 9,
   "onchain_hours": {
    "eth": 4.0,
    "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 1.58
+   "bsc": 1.44
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 11,
-  "testnet_new": 4,
+  "testnet_hot": 14,
+  "testnet_new": 6,
   "testnets": {
-   "sepolia": 10,
+   "sepolia": 12,
    "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -39,7 +39,7 @@
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 0,
+   "megaeth-testnet": 1,
    "polygon-amoy": 0,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
@@ -47,218 +47,46 @@
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 11,
-  "mints_new": 2,
+  "mints_hot": 8,
+  "mints_new": 1,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 37
+  "outcome_snapshots": 69
  },
  "tokens": [
   {
-   "score": 78,
+   "score": 71,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL",
-    "name": "KarenBench / SOL",
-    "token": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+    "pool": "6f2V3yfi4eJAxcqnnXKxMnzjc1DydGhEjMNU4gpcDEYz",
+    "name": "XTEN / SOL",
+    "token": "6xZ3zNozJfvkpjmzwyPwekZFbbzsMVxryHhyUevoeJPH",
     "dex": "pumpswap",
-    "created_at": "2026-11-28T22:37:04Z",
-    "liquidity_usd": 162279.0646,
-    "fdv_usd": 4668064.31155206,
+    "created_at": "2026-11-29T02:00:24Z",
+    "liquidity_usd": 125570.6917,
+    "fdv_usd": 1146664.805,
     "mcap_usd": null,
-    "vol_24h": 2684197.30350756,
-    "buys_24h": 69992,
-    "sells_24h": 38593,
-    "buyers_24h": 11223,
-    "price_chg_24h": 1079.325
+    "vol_24h": 41559231.4018618,
+    "buys_24h": 49410,
+    "sells_24h": 45058,
+    "buyers_24h": 4069,
+    "price_chg_24h": 305.198
    },
    "info": {
-    "symbol": "KarenBench",
-    "websites": [
-     "https://x.com/elonmusk/status/2126787897961648383"
-    ],
-    "twitter": "elonmusk/status/2126787897961648383",
+    "symbol": "XTEN",
+    "websites": [],
+    "twitter": "extendedapp",
     "telegram": null,
     "discord": null,
-    "description": "KarenBench",
-    "gt_score": 54.23376623376623,
-    "holder_count": 7355,
-    "top10_pct": 21.6014
+    "description": "Extended",
+    "gt_score": 50.701298701298704,
+    "holder_count": 4099,
+    "top10_pct": 21.5124
    },
    "security": {
     "source": "goplus-sol",
     "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 76,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "CA2YSRWEPKT4ZYztwETe28fEoJLzTBefu1vFuQezaGDn",
-    "name": "SIS / SOL",
-    "token": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
-    "dex": "pumpswap",
-    "created_at": "2026-11-28T23:04:38Z",
-    "liquidity_usd": 129206.239,
-    "fdv_usd": 2954699.75799529,
-    "mcap_usd": null,
-    "vol_24h": 1991805.62860996,
-    "buys_24h": 74871,
-    "sells_24h": 37158,
-    "buyers_24h": 11913,
-    "price_chg_24h": 2911.811
-   },
-   "info": {
-    "symbol": "SIS",
-    "websites": [
-     "https://sisafellites.lol"
-    ],
-    "twitter": "sisatellites_x",
-    "telegram": null,
-    "discord": null,
-    "description": "Superintelligence satellites start answering questions before you ask. Too late. They already know!!",
-    "gt_score": 54.23376623376623,
-    "holder_count": 9536,
-    "top10_pct": 13.188
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 74,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
-    "name": "XRP1000 / SOL",
-    "token": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-    "dex": "pumpswap",
-    "created_at": "2026-11-28T19:51:13Z",
-    "liquidity_usd": 26338.5801,
-    "fdv_usd": 143034.295955924,
-    "mcap_usd": null,
-    "vol_24h": 295020.292574113,
-    "buys_24h": 5427,
-    "sells_24h": 4246,
-    "buyers_24h": 2190,
-    "price_chg_24h": 402.771
-   },
-   "info": {
-    "symbol": "XRP1000",
-    "websites": [
-     "https://xrp1000.fun"
-    ],
-    "twitter": "xrp1000_fun",
-    "telegram": "XRP1000_FUN",
-    "discord": null,
-    "description": "",
-    "gt_score": 38.10909090909092,
-    "holder_count": 562,
-    "top10_pct": 42.2367
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 72,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
-    "name": "Fortnite2 / SOL",
-    "token": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-    "dex": "pumpswap",
-    "created_at": "2026-11-28T23:17:26Z",
-    "liquidity_usd": 39939.9081,
-    "fdv_usd": 256886.808321641,
-    "mcap_usd": null,
-    "vol_24h": 2426033.67758824,
-    "buys_24h": 40860,
-    "sells_24h": 32365,
-    "buyers_24h": 8871,
-    "price_chg_24h": 708.706
-   },
-   "info": {
-    "symbol": "Fortnite2",
-    "websites": [
-     "https://axiom.trade/pulse?chains=sol&pulseChains=sol&trackerChains=sol&discoverChains=sol"
-    ],
-    "twitter": "intelligentdog9/status/2126816540162970074",
-    "telegram": null,
-    "discord": null,
-    "description": "",
-    "gt_score": 45.09090909090909,
-    "holder_count": 3434,
-    "top10_pct": 21.8248
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 67,
-   "warnings": [
-    "no_security_data"
-   ],
-   "market": {
-    "network": "solana",
-    "pool": "9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii",
-    "name": "MemeGuys / SOL",
-    "token": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-    "dex": "pumpswap",
-    "created_at": "2026-11-29T03:32:29Z",
-    "liquidity_usd": 61459.0941,
-    "fdv_usd": 740024.435134179,
-    "mcap_usd": null,
-    "vol_24h": 1157806.08424613,
-    "buys_24h": 48007,
-    "sells_24h": 22052,
-    "buyers_24h": 8077,
-    "price_chg_24h": 1294.715
-   },
-   "info": {
-    "symbol": "MemeGuys",
-    "websites": [
-     "https://memeguys.space"
-    ],
-    "twitter": "memeguysx",
-    "telegram": null,
-    "discord": null,
-    "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells.",
-    "gt_score": 52.987012987012996,
-    "holder_count": 9895,
-    "top10_pct": 5.1439
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": false,
     "mintable": false,
     "freezable": false,
     "closable": false,
@@ -270,132 +98,134 @@
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0xe63eed6d49ed596082e3327a5c7d9735d8d2f489",
-   "inflow_usd": 20837098,
-   "block_7d": 26469721,
+   "address": "0x8bcd746976885b5832bad07b4921e3f2dd1d3703",
+   "inflow_usd": 93133819,
+   "block_7d": 26472241,
+   "name": "KPK USDC LiquidLane",
+   "symbol": "KPK_USDC_LL",
+   "code_bytes": 808,
+   "decimals": 18,
+   "total_supply": 1141089.8499474349,
+   "proxy_impl": "0x41069a712facc421fe194caa59667456863a780e",
+   "code_hash": "7e83894044644d3d",
+   "features": [
+    "erc20",
+    "vault_4626",
+    "owner"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0x31313494de579734fde0b9b6ce7006a92b093c3c",
+   "inflow_usd": 1777189,
+   "block_7d": 26472241,
    "name": "",
    "symbol": "",
    "code_bytes": 11784,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "c1172118c70a1b82",
+   "code_hash": "e80433a06fe6db5c",
    "features": [
     "vault_4626"
    ],
    "kind": "vault"
   },
   {
-   "chain": "eth",
-   "address": "0xc54b4e08c1dcc199fdd35c6b5ab589ffd3428a8d",
-   "inflow_usd": 14176039,
-   "block_7d": 26469721,
-   "name": "Vault Bridge USDT",
-   "symbol": "vbgtUSDT",
-   "code_bytes": 19730,
-   "decimals": 18,
-   "total_supply": 2288253.982823357,
-   "code_hash": "fa373417d5d2cb54",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0xb8274efadb953fe9ae052d481a3fc5b6a3ced703",
-   "inflow_usd": 10886442,
-   "block_7d": 26469721,
-   "name": "Uniswap USDT",
-   "symbol": "uniUSDT",
-   "code_bytes": 21808,
-   "decimals": 18,
-   "total_supply": 2447061.985371389,
-   "code_hash": "1662550638e3d664",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0x134ccaaa4f1e4552ec8aecb9e4a2360ddcf8df76",
-   "inflow_usd": 3643956,
-   "block_7d": 26469721,
+   "chain": "arbitrum",
+   "address": "0x2df1c51e09aecf9cacb7bc98cb1742757f163df7",
+   "inflow_usd": 912101,
+   "block_7d": 526566538,
    "name": "",
    "symbol": "",
-   "code_bytes": 3861,
+   "code_bytes": 19394,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "309f85011917adb2",
-   "features": [
-    "erc20",
-    "vault_4626"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0x282f61f3408e051cbe59b0700287226e680fc579",
-   "inflow_usd": 2643950,
-   "block_7d": 26469721,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 11784,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "14adf63b0991a35c",
-   "features": [
-    "vault_4626"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0xe571b648569619566cf6ce1060c97b621cb635d3",
-   "inflow_usd": 1322519,
-   "block_7d": 26469721,
-   "name": "Gauntlet USDT Frontier",
-   "symbol": "gtusdtf",
-   "code_bytes": 21808,
-   "decimals": 18,
-   "total_supply": 1048463.2731310732,
-   "code_hash": "1662550638e3d664",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x138ec5e1be736bf9b37e2d41ec8070c5e04f3ff6",
-   "inflow_usd": 322465,
-   "block_7d": 135054410,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 20024,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "1e1a9ede06d4dbf4",
+   "code_hash": "6e5305021ff04bba",
    "features": [],
    "kind": "other"
   },
   {
    "chain": "bsc",
-   "address": "0x80a88c1042fb78c27acb97e0b0bb22eed95eed42",
-   "inflow_usd": 305214,
-   "block_7d": 135054410,
+   "address": "0x127ee6f17df7f1570d849e094b56aca7aae14311",
+   "inflow_usd": 970046,
+   "block_7d": 135124146,
    "name": "",
    "symbol": "",
    "code_bytes": 20024,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "2ad728c887fa0972",
+   "code_hash": "35a1ba44147a5670",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0xb778e99b2cc0be2306402d99d5b4e2f1316c6e53",
+   "inflow_usd": 906789,
+   "block_7d": 135124146,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "0ea148bb7a1f80b5",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0xb94592864168b182ab631aaea8c2102a88fcaa87",
+   "inflow_usd": 757273,
+   "block_7d": 135124146,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "4704af72d8fbd941",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0x09c7a6fc12e07b41d6c03f2a767b25d3a573f3aa",
+   "inflow_usd": 729318,
+   "block_7d": 135124146,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "32cd57b92a3867c6",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0x31c4527ed1a0f90da4e3dd97697c0f1243c02f05",
+   "inflow_usd": 612059,
+   "block_7d": 135124146,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "acd0aeb755885ad0",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0x425a6ad807c5a7969a9934dd18a4964b24afef91",
+   "inflow_usd": 588164,
+   "block_7d": 135124146,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "aebdedc80bf2c3d6",
    "features": [],
    "kind": "other"
   }
@@ -403,68 +233,66 @@
  "new_testnet": [
   {
    "testnet": "sepolia",
-   "address": "0x2f78353a9a3c59764ed4ca9e6bdde70f14703406",
-   "users_sample": 103,
-   "txs_sample": 323,
-   "explorer": "https://sepolia.etherscan.io/address/0x2f78353a9a3c59764ed4ca9e6bdde70f14703406",
+   "address": "0x3901eda61d010f16e3f98483f70308ee6fbc6cea",
+   "users_sample": 61,
+   "txs_sample": 301,
+   "explorer": "https://sepolia.etherscan.io/address/0x3901eda61d010f16e3f98483f70308ee6fbc6cea",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0x50c00d511a7ac3379c0f5bf722797828ff6ccc00",
-   "users_sample": 73,
-   "txs_sample": 133,
-   "explorer": "https://sepolia.etherscan.io/address/0x50c00d511a7ac3379c0f5bf722797828ff6ccc00",
+   "address": "0xfef9551869211c7fb4597744a0368ab4b59095cb",
+   "users_sample": 60,
+   "txs_sample": 92,
+   "explorer": "https://sepolia.etherscan.io/address/0xfef9551869211c7fb4597744a0368ab4b59095cb",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0x02df4ba4948a0dfc0c73e4092f5dd01a8370abdb",
-   "users_sample": 62,
-   "txs_sample": 106,
-   "explorer": "https://sepolia.etherscan.io/address/0x02df4ba4948a0dfc0c73e4092f5dd01a8370abdb",
+   "address": "0xb128e59c3a8d0e1ad842a80c92d2c3408132a8d7",
+   "users_sample": 59,
+   "txs_sample": 170,
+   "explorer": "https://sepolia.etherscan.io/address/0xb128e59c3a8d0e1ad842a80c92d2c3408132a8d7",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0x932f2f5499274fbb4a229b44864cc3cc9d3e1ced",
-   "users_sample": 47,
-   "txs_sample": 140,
-   "explorer": "https://sepolia.etherscan.io/address/0x932f2f5499274fbb4a229b44864cc3cc9d3e1ced",
+   "address": "0xaa33a79e5f69529606f9aa9505d614569cd76dcf",
+   "users_sample": 53,
+   "txs_sample": 95,
+   "explorer": "https://sepolia.etherscan.io/address/0xaa33a79e5f69529606f9aa9505d614569cd76dcf",
    "chainid": 11155111
+  },
+  {
+   "testnet": "sepolia",
+   "address": "0xd20558392c3d84ee9c8e4c84801ba3802b57c359",
+   "users_sample": 34,
+   "txs_sample": 67,
+   "explorer": "https://sepolia.etherscan.io/address/0xd20558392c3d84ee9c8e4c84801ba3802b57c359",
+   "chainid": 11155111
+  },
+  {
+   "testnet": "megaeth-testnet",
+   "address": "0x13007c74518f0dedec7b8c04be91a296a643278c",
+   "users_sample": 193,
+   "txs_sample": 225,
+   "explorer": "https://www.megaexplorer.xyz/address/0x13007c74518f0dedec7b8c04be91a296a643278c",
+   "chainid": 6342
   }
  ],
  "new_mints": [
   {
-   "chain": "unichain",
-   "address": "0x0f8f39b92776d9136408280c7209bebe4351123b",
-   "mints": 100,
-   "recipients": 100,
-   "std": "erc20",
-   "block_7d": 64590107,
-   "name": "TIME Token",
-   "symbol": "TIME",
-   "code_bytes": 12505,
-   "decimals": 18,
-   "total_supply": 10002048.499999018,
-   "code_hash": "7363938151d47bff",
-   "features": [
-    "erc20"
-   ],
-   "kind": "token"
-  },
-  {
    "chain": "monad",
-   "address": "0x7b27298538ce739684b250fc056772ac2b7e0438",
-   "mints": 32,
-   "recipients": 32,
+   "address": "0xecfee1eea692ea8614b0b72b54eba4f8dba812c1",
+   "mints": 92,
+   "recipients": 92,
    "std": "erc721",
-   "block_7d": 124384598,
-   "name": "Obsidian Beacon Zero",
-   "symbol": "OBBZ",
+   "block_7d": 124499928,
+   "name": "Obsidian Terminal Zero",
+   "symbol": "OBTZ",
    "code_bytes": 20731,
    "decimals": 0,
-   "total_supply": 200.0,
+   "total_supply": 161.0,
    "code_hash": "f76f2f48b59e6349",
    "features": [
     "erc20",
