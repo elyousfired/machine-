@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-11-28T18:57:04Z",
+ "generated_at": "2026-11-29T00:38:15Z",
  "stats": {
-  "pools": 320,
-  "new": 1017,
-  "market_pass": 5,
-  "shortlisted": 1,
-  "young_rechecked": 797,
+  "pools": 323,
+  "new": 1016,
+  "market_pass": 6,
+  "shortlisted": 3,
+  "young_rechecked": 794,
   "young_promoted": 0,
   "networks": 221,
-  "networks_scanned": 30,
-  "sinks_noise_dropped": 20,
-  "sinks_checked": 295,
-  "new_sinks": 11,
+  "networks_scanned": 29,
+  "sinks_noise_dropped": 18,
+  "sinks_checked": 257,
+  "new_sinks": 4,
   "onchain_hours": {
    "eth": 4.0,
    "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 2.02
+   "bsc": 2.12
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 16,
+  "testnet_hot": 13,
   "testnet_new": 3,
   "testnets": {
-   "sepolia": 14,
+   "sepolia": 12,
    "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -40,53 +40,141 @@
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
    "megaeth-testnet": 0,
-   "polygon-amoy": 1,
+   "polygon-amoy": 0,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 4,
-  "mints_new": 0,
+  "mints_hot": 9,
+  "mints_new": 1,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 68
+  "outcome_snapshots": 39
  },
  "tokens": [
   {
-   "score": 67,
+   "score": 74,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-    "name": "Artcoin / SOL",
-    "token": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-    "dex": "pumpswap",
-    "created_at": "2026-11-28T14:32:09Z",
-    "liquidity_usd": 47496.0042,
-    "fdv_usd": 342462.013065293,
+    "pool": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
+    "name": "CEO / SOL",
+    "token": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+    "dex": "raydium",
+    "created_at": "2026-11-28T19:32:05Z",
+    "liquidity_usd": 81812.931,
+    "fdv_usd": 225949.4007,
     "mcap_usd": null,
-    "vol_24h": 3146860.00498565,
-    "buys_24h": 50978,
-    "sells_24h": 36474,
-    "buyers_24h": 10386,
-    "price_chg_24h": 1151.656
+    "vol_24h": 343999.228552206,
+    "buys_24h": 4242,
+    "sells_24h": 2689,
+    "buyers_24h": 1692,
+    "price_chg_24h": 114.841
    },
    "info": {
-    "symbol": "Artcoin",
-    "websites": [],
-    "twitter": "meggarwicky/status/2126685112167248050",
+    "symbol": "CEO",
+    "websites": [
+     "https://www.floatlaunch.xyz/tokens/FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
+    ],
+    "twitter": "nyoruki/status/2126453514817933562",
     "telegram": null,
     "discord": null,
-    "description": "Deployed using https://j7tracker.io",
-    "gt_score": 44.05194805194805,
-    "holder_count": 4169,
-    "top10_pct": 26.2435
+    "description": "",
+    "gt_score": 41.84935064935065,
+    "holder_count": 1067,
+    "top10_pct": 38.7676
    },
    "security": {
     "source": "goplus-sol",
     "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 73,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
+    "name": "STEADY / SOL",
+    "token": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+    "dex": "raydium",
+    "created_at": "2026-11-28T00:04:40Z",
+    "liquidity_usd": 68422.608,
+    "fdv_usd": 242790.928659765,
+    "mcap_usd": null,
+    "vol_24h": 1117175.11896294,
+    "buys_24h": 10953,
+    "sells_24h": 8963,
+    "buyers_24h": 3407,
+    "price_chg_24h": -15.209
+   },
+   "info": {
+    "symbol": "STEADY",
+    "websites": [
+     "https://steadypad.fun"
+    ],
+    "twitter": "Steadypad_fun",
+    "telegram": null,
+    "discord": null,
+    "description": "",
+    "gt_score": 50.49350649350649,
+    "holder_count": 1388,
+    "top10_pct": 34.8059
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 66,
+   "warnings": [
+    "no_security_data"
+   ],
+   "market": {
+    "network": "solana",
+    "pool": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
+    "name": "nelson / SOL",
+    "token": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+    "dex": "pumpswap",
+    "created_at": "2026-11-28T17:08:43Z",
+    "liquidity_usd": 33792.9007,
+    "fdv_usd": 191780.6169,
+    "mcap_usd": null,
+    "vol_24h": 2474951.51643136,
+    "buys_24h": 40236,
+    "sells_24h": 28672,
+    "buyers_24h": 7653,
+    "price_chg_24h": 494.049
+   },
+   "info": {
+    "symbol": "nelson",
+    "websites": [
+     "https://x.com/PupperNelson/status/1046428179618045952?a=F_mNKpeZLyYgJs5WXqY&s=20"
+    ],
+    "twitter": "Chilldev69/status/2126720618767044821",
+    "telegram": null,
+    "discord": null,
+    "description": "His name is Nelson not walter",
+    "gt_score": 45.09090909090909,
+    "holder_count": 2538,
+    "top10_pct": 23.5555
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": false,
     "mintable": false,
     "freezable": false,
     "closable": false,
@@ -98,32 +186,46 @@
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0xe43210a26355ba976cdf549c2b25a7d745580b5b",
-   "inflow_usd": 100000060,
-   "block_7d": 26465362,
+   "address": "0x5e7c120c8b1d3bd1eeb2c757def0e0f74272c6f0",
+   "inflow_usd": 1299418,
+   "block_7d": 26467187,
    "name": "",
    "symbol": "",
-   "code_bytes": 9772,
+   "code_bytes": 11784,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "b40828eb0ef39f4e",
+   "code_hash": "db0c1738c88dfdbf",
    "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
+    "vault_4626"
    ],
    "kind": "vault"
   },
   {
    "chain": "eth",
-   "address": "0x55c1b6e461a6334b567baf0feb5d728715446f05",
-   "inflow_usd": 21987456,
-   "block_7d": 26465362,
-   "name": "Pendle Ecosystem USDC",
-   "symbol": "pendleUSDC",
+   "address": "0xdf62f57ea333a842db200d4892c90f98204fa22f",
+   "inflow_usd": 1166712,
+   "block_7d": 26467187,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 11784,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "f273671749ec0b1e",
+   "features": [
+    "vault_4626"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0xbeeff047c03714965a54b671a37c18bef6b96210",
+   "inflow_usd": 969666,
+   "block_7d": 26467187,
+   "name": "Waterline Reservoir USDC",
+   "symbol": "reservoirUSDC",
    "code_bytes": 21808,
    "decimals": 18,
-   "total_supply": 21614988.74243318,
+   "total_supply": 11620308.85693494,
    "code_hash": "80c0341311dfa607",
    "features": [
     "erc20",
@@ -133,137 +235,16 @@
    "kind": "vault"
   },
   {
-   "chain": "eth",
-   "address": "0xb4ef300b1139d1dc313b29d2f19970b10a63bfc8",
-   "inflow_usd": 2669362,
-   "block_7d": 26465362,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 18569,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "86c54350bed8b133",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "eth",
-   "address": "0x92872b97d89b54646d036e3afd2bccb84d8e3ca1",
-   "inflow_usd": 2635084,
-   "block_7d": 26465362,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 11784,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "6a090ca71f66cc25",
-   "features": [
-    "vault_4626"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
-   "inflow_usd": 2380022,
-   "block_7d": 26465362,
-   "name": "Steakhouse USDT",
-   "symbol": "steakUSDT",
-   "code_bytes": 19340,
-   "decimals": 18,
-   "total_supply": 63081687.32410725,
-   "code_hash": "94de0139edb46a05",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0xc66c742fe1cc22f9aa9ad5fcfa3a01da26707234",
-   "inflow_usd": 2170658,
-   "block_7d": 26465362,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 24218,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "92ea5eed7b8e89ec",
-   "features": [
-    "erc20",
-    "vault_4626"
-   ],
-   "kind": "vault"
-  },
-  {
    "chain": "bsc",
-   "address": "0x8955a9dd4a496a775ea662bdb0a43266ce1231de",
-   "inflow_usd": 1399346,
-   "block_7d": 134940935,
+   "address": "0x956b23378212260c91ff6c31d06e56e4ddc3d0cb",
+   "inflow_usd": 977011,
+   "block_7d": 134986348,
    "name": "",
    "symbol": "",
-   "code_bytes": 16206,
+   "code_bytes": 20024,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "9f9d8269a9221c57",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x5836abdf71efa0e5dd5a590aba36ed5ae75730ac",
-   "inflow_usd": 1286469,
-   "block_7d": 134940935,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 16206,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "7af003c492acb26b",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0xa2349c76cb0806103e913d0f1c5786fb5c60d3ca",
-   "inflow_usd": 733057,
-   "block_7d": 134940935,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 16206,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "087fb6768e00e87b",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0xce55e2e559bd6adae9ef1c900de95494b5d6d4c1",
-   "inflow_usd": 329939,
-   "block_7d": 134940935,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 16206,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "6953d598c7fac36c",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x6a000f20005980200259b80c5102003040001068",
-   "inflow_usd": 260355,
-   "block_7d": 134940935,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 24562,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "f328be5349214e0a",
+   "code_hash": "bb5c800b833e7181",
    "features": [],
    "kind": "other"
   }
@@ -271,29 +252,81 @@
  "new_testnet": [
   {
    "testnet": "sepolia",
-   "address": "0x24afedb259e50b005c855aefd8927f8adf590758",
-   "users_sample": 82,
-   "txs_sample": 292,
-   "explorer": "https://sepolia.etherscan.io/address/0x24afedb259e50b005c855aefd8927f8adf590758",
+   "address": "0xcb82e72d3689587b9613349ff51bcc8f4bb6b0b2",
+   "users_sample": 55,
+   "txs_sample": 101,
+   "explorer": "https://sepolia.etherscan.io/address/0xcb82e72d3689587b9613349ff51bcc8f4bb6b0b2",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0xda3d75e9ca3a310b0da7bb963631d548558c06ce",
-   "users_sample": 68,
-   "txs_sample": 224,
-   "explorer": "https://sepolia.etherscan.io/address/0xda3d75e9ca3a310b0da7bb963631d548558c06ce",
+   "address": "0xad24f2a145d85a7b27ec28d1c82d9fd1ecea4132",
+   "users_sample": 49,
+   "txs_sample": 123,
+   "explorer": "https://sepolia.etherscan.io/address/0xad24f2a145d85a7b27ec28d1c82d9fd1ecea4132",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0xdda913d907f73895ba4d05f7ce71e37b4f303882",
-   "users_sample": 66,
-   "txs_sample": 150,
-   "explorer": "https://sepolia.etherscan.io/address/0xdda913d907f73895ba4d05f7ce71e37b4f303882",
+   "address": "0xacd5de48b06a94dd905fdec32661e131265ed46d",
+   "users_sample": 45,
+   "txs_sample": 71,
+   "explorer": "https://sepolia.etherscan.io/address/0xacd5de48b06a94dd905fdec32661e131265ed46d",
    "chainid": 11155111
   }
  ],
- "new_mints": [],
- "new_protocols": []
+ "new_mints": [
+  {
+   "chain": "monad",
+   "address": "0xde458e15b1ba65a7fd0f0e3efe38f045b1a10fa1",
+   "mints": 21,
+   "recipients": 21,
+   "std": "erc721",
+   "block_7d": 124294318,
+   "name": "Apex Relay Zero",
+   "symbol": "APRZ",
+   "code_bytes": 20731,
+   "decimals": 0,
+   "total_supply": 34.0,
+   "code_hash": "f76f2f48b59e6349",
+   "features": [
+    "erc20",
+    "erc721",
+    "pausable"
+   ],
+   "kind": "nft"
+  }
+ ],
+ "new_protocols": [
+  {
+   "id": "succinct",
+   "name": "Succinct",
+   "url": "",
+   "twitter": "SuccinctLabs",
+   "category": "Developer Tools",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "0x6BEF15D938d4E72056AC92Ea4bDD0D76B1C4ad29",
+   "gecko_id": "succinct",
+   "description": "Succinct Prover Network is a decentralized marketplace for zero-knowledge proofs, where requesters pay provers in PROVE to generate SP1 proofs, settled on Ethereum.",
+   "listed_at": 1795895096
+  },
+  {
+   "id": "cardsiq",
+   "name": "CardsIQ",
+   "url": "",
+   "twitter": "SellOnCardsIQ",
+   "category": "Physical TCG",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "CardsIQ provides financial infrastructure for the collectibles industry, enabling instant liquidity through buybacks, marketplace transactions, and USDC settlement on Solana.",
+   "listed_at": 1795895569
+  }
+ ]
 }
