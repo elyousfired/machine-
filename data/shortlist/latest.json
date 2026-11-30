@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-11-30T08:27:04Z",
+ "generated_at": "2026-11-30T22:33:51Z",
  "stats": {
-  "pools": 389,
-  "new": 1206,
-  "market_pass": 10,
-  "shortlisted": 3,
-  "young_rechecked": 927,
-  "young_promoted": 4,
+  "pools": 353,
+  "new": 1063,
+  "market_pass": 5,
+  "shortlisted": 2,
+  "young_rechecked": 833,
+  "young_promoted": 0,
   "networks": 221,
-  "networks_scanned": 30,
-  "sinks_noise_dropped": 10,
-  "sinks_checked": 239,
-  "new_sinks": 1,
+  "networks_scanned": 31,
+  "sinks_noise_dropped": 18,
+  "sinks_checked": 254,
+  "new_sinks": 2,
   "onchain_hours": {
    "eth": 4.0,
    "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 1.94
+   "bsc": 2.61
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 7,
-  "testnet_new": 2,
+  "testnet_hot": 14,
+  "testnet_new": 3,
   "testnets": {
-   "sepolia": 6,
+   "sepolia": 10,
    "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -39,94 +39,50 @@
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 0,
-   "polygon-amoy": 0,
+   "megaeth-testnet": 1,
+   "polygon-amoy": 2,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
-   "solana-testnet": 0
+   "solana-testnet": "fail"
   },
-  "mints_hot": 10,
+  "mints_hot": 6,
   "mints_new": 0,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 41
+  "outcome_snapshots": 76
  },
  "tokens": [
   {
-   "score": 74,
+   "score": 68,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf",
-    "name": "GROKTIMUS / SOL",
-    "token": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+    "pool": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+    "name": "INFINITE / SOL",
+    "token": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
     "dex": "pumpswap",
-    "created_at": "2026-11-29T22:22:07Z",
-    "liquidity_usd": 79484.6396,
-    "fdv_usd": 1144939.70561678,
+    "created_at": "2026-11-30T14:04:26Z",
+    "liquidity_usd": 60902.4958,
+    "fdv_usd": 478221.103959543,
     "mcap_usd": null,
-    "vol_24h": 1411597.98394643,
-    "buys_24h": 52484,
-    "sells_24h": 30672,
-    "buyers_24h": 8139,
-    "price_chg_24h": 308.983
+    "vol_24h": 4072001.61852482,
+    "buys_24h": 50753,
+    "sells_24h": 43031,
+    "buyers_24h": 11203,
+    "price_chg_24h": 1814.51
    },
    "info": {
-    "symbol": "GROKTIMUS",
-    "websites": [
-     "https://groktimusmeme.fun"
-    ],
-    "twitter": "GroktimusMeme",
+    "symbol": "INFINITE",
+    "websites": [],
+    "twitter": "jerzadev/status/2127403240392134854",
     "telegram": null,
     "discord": null,
-    "description": "GROKTIMUS",
-    "gt_score": 55.06493506493507,
+    "description": "Deployed using https://j7tracker.io",
+    "gt_score": 49.038961038961034,
     "holder_count": null,
-    "top10_pct": 23.4213
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 71,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
-    "name": "DUCK / SOL",
-    "token": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-    "dex": "pumpswap",
-    "created_at": "2026-11-30T05:08:42Z",
-    "liquidity_usd": 22330.3617,
-    "fdv_usd": 96516.4764899994,
-    "mcap_usd": null,
-    "vol_24h": 935625.079314129,
-    "buys_24h": 13086,
-    "sells_24h": 9876,
-    "buyers_24h": 3482,
-    "price_chg_24h": 220.358
-   },
-   "info": {
-    "symbol": "DUCK",
-    "websites": [
-     "https://rubberduck.family"
-    ],
-    "twitter": "rubberduckfam",
-    "telegram": null,
-    "discord": null,
-    "description": "",
-    "gt_score": 49.24675324675325,
-    "holder_count": null,
-    "top10_pct": 32.8804
+    "top10_pct": 37.4651
    },
    "security": {
     "source": "goplus-sol",
@@ -143,30 +99,30 @@
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "2RDD2diB2Wnat4w95etrtRrytTGMueRfd1kFAW78YQuw",
-    "name": "Bully / SOL",
-    "token": "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
+    "pool": "BBULBhUk1LnhhRndzYrDRh4ru1Gqw6hC4XEgGfT1SC5j",
+    "name": "fuck / SOL",
+    "token": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
     "dex": "pumpswap",
-    "created_at": "2026-11-29T13:54:10Z",
-    "liquidity_usd": 34584.0565,
-    "fdv_usd": 218595.6449,
+    "created_at": "2026-11-29T22:25:06Z",
+    "liquidity_usd": 34143.2224,
+    "fdv_usd": 168210.712908574,
     "mcap_usd": null,
-    "vol_24h": 1008234.5309007,
-    "buys_24h": 16810,
-    "sells_24h": 12461,
-    "buyers_24h": 3982,
-    "price_chg_24h": 614.689
+    "vol_24h": 2947715.98909205,
+    "buys_24h": 50383,
+    "sells_24h": 39967,
+    "buyers_24h": 10884,
+    "price_chg_24h": 149.67
    },
    "info": {
-    "symbol": "Bully",
+    "symbol": "fuck",
     "websites": [],
-    "twitter": "orenjiweb3/status/2127025106111328511",
+    "twitter": "Brekfres/status/2127165745582772598",
     "telegram": null,
     "discord": null,
-    "description": "Bull version of Billy",
-    "gt_score": 46.129870129870135,
+    "description": "https://x.com/Brekfres/status/2127165745582772598",
+    "gt_score": 48.20779220779221,
     "holder_count": null,
-    "top10_pct": 37.2232
+    "top10_pct": 28.1892
    },
    "security": {
     "source": "goplus-sol",
@@ -181,42 +137,163 @@
  ],
  "new_sinks": [
   {
-   "chain": "bsc",
-   "address": "0xbb984ce670100aa855f6152f88b26ee57f4ea82a",
-   "inflow_usd": 800000,
-   "block_7d": 135240940,
+   "chain": "eth",
+   "address": "0x9dd0ceb7cac214777014d2f664db3c20f0838d53",
+   "inflow_usd": 9166561,
+   "block_7d": 26480949,
    "name": "",
    "symbol": "",
-   "code_bytes": 17153,
+   "code_bytes": 11784,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "684d35568e31c5c6",
+   "code_hash": "ac54f50d6d349b13",
    "features": [
-    "erc20",
-    "public_mint",
-    "owner"
+    "vault_4626"
    ],
-   "kind": "token_public_mint"
+   "kind": "vault"
+  },
+  {
+   "chain": "bsc",
+   "address": "0x1b91688f4b67fdd660b3a7ea95b3246548c03d55",
+   "inflow_usd": 986818,
+   "block_7d": 135353425,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 16206,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "8f068a451367b217",
+   "features": [],
+   "kind": "other"
   }
  ],
  "new_testnet": [
   {
    "testnet": "sepolia",
-   "address": "0xca9dde66155f63d0afc51f61360c27050d95b62a",
-   "users_sample": 176,
-   "txs_sample": 253,
-   "explorer": "https://sepolia.etherscan.io/address/0xca9dde66155f63d0afc51f61360c27050d95b62a",
+   "address": "0x96fe09f32b035efed1850e2fd464e3df10ae9b50",
+   "users_sample": 39,
+   "txs_sample": 133,
+   "explorer": "https://sepolia.etherscan.io/address/0x96fe09f32b035efed1850e2fd464e3df10ae9b50",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0xee447f469787d1f3053a7af10feaab2512981695",
-   "users_sample": 58,
-   "txs_sample": 78,
-   "explorer": "https://sepolia.etherscan.io/address/0xee447f469787d1f3053a7af10feaab2512981695",
+   "address": "0x5559b17c0b37e99478eec6b00d8fb45ef991ea10",
+   "users_sample": 35,
+   "txs_sample": 93,
+   "explorer": "https://sepolia.etherscan.io/address/0x5559b17c0b37e99478eec6b00d8fb45ef991ea10",
+   "chainid": 11155111
+  },
+  {
+   "testnet": "sepolia",
+   "address": "0xfd52e4ac9c0d2e6324b7b196587a4502e880bea7",
+   "users_sample": 29,
+   "txs_sample": 41,
+   "explorer": "https://sepolia.etherscan.io/address/0xfd52e4ac9c0d2e6324b7b196587a4502e880bea7",
    "chainid": 11155111
   }
  ],
  "new_mints": [],
- "new_protocols": []
+ "new_protocols": [
+  {
+   "id": "lista-launchpool-staking",
+   "name": "Lista Launchpool Staking",
+   "url": "https://lista.org",
+   "twitter": "lista_dao",
+   "category": "Yield",
+   "chains": [
+    "Binance"
+   ],
+   "tvl": 45575436.94667325,
+   "audits": "2",
+   "audit_links": [
+    "https://docs.bsc.lista.org/security/audit-reports"
+   ],
+   "token_address": "bsc:0xFceB31A79F71AC9CBDCF853519c1b12D379EdC46",
+   "gecko_id": null,
+   "description": "slisBNB staked through Lista DAO for Binance Launchpool eligibility.",
+   "listed_at": 1796065327
+  },
+  {
+   "id": "hadronfi",
+   "name": "HadronFi",
+   "url": "",
+   "twitter": "Hadron_Fi",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 2136588.970022282,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "HadronFi is a Programmable Prop AMM on Solana. Each pool quotes around a price feed its operator pushes on-chain, so issuers and market makers can run markets for their own assets (tokenized stocks, gold, stablecoins, LSTs), routed through Jupiter, Titan and OKX.",
+   "listed_at": 1796065069
+  },
+  {
+   "id": "goldstein-group",
+   "name": "Goldstein Group",
+   "url": "",
+   "twitter": "GldstnOnChain",
+   "category": "Indexes",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 352242.21794346627,
+   "audits": null,
+   "audit_links": null,
+   "token_address": "robinhood:0xfCE34D21A92069100E3226638140706cF03a266E",
+   "gecko_id": "goldstein",
+   "description": "On-chain index funds (G-Funds) on Robinhood Chain: baskets of tokenized stocks and tokens, minted and redeemed against the fund's underlying assets.",
+   "listed_at": 1796047966
+  },
+  {
+   "id": "tessel",
+   "name": "Tessel",
+   "url": "",
+   "twitter": "tesselfamily",
+   "category": "Dexs",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 4191.257034169553,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "robinhood:0x9eE0ccb81756fa7EF4719a14B450A65b88e3Bb3E",
+   "gecko_id": null,
+   "description": "Tessel is a DEX with discrete price bins for steady markets, single-range pools for new ones, one router across both, and a Dark Pool for private swaps.",
+   "listed_at": 1796057884
+  },
+  {
+   "id": "achswap",
+   "name": "Achswap",
+   "url": "",
+   "twitter": "AchProtocol",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Decentralized exchange and liquidity infrastructure.",
+   "listed_at": 1796041610
+  },
+  {
+   "id": "idx-exchange",
+   "name": "IDX Exchange",
+   "url": "https://dex.idxsolana.io",
+   "twitter": "IDX_CryptoEx",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "IDX Exchange is a wallet-funded perpetual futures interface on Orderly Network: crypto, gold, stock and index perps with up to 100x, plus spot Swap, funded from a self-custody wallet.",
+   "listed_at": 1796064761
+  }
+ ]
 }
