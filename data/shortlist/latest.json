@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-11-29T17:50:34Z",
+ "generated_at": "2026-11-30T00:13:43Z",
  "stats": {
-  "pools": 359,
-  "new": 1201,
-  "market_pass": 7,
-  "shortlisted": 1,
-  "young_rechecked": 947,
+  "pools": 332,
+  "new": 1162,
+  "market_pass": 5,
+  "shortlisted": 2,
+  "young_rechecked": 946,
   "young_promoted": 1,
   "networks": 221,
-  "networks_scanned": 31,
-  "sinks_noise_dropped": 18,
-  "sinks_checked": 303,
-  "new_sinks": 9,
+  "networks_scanned": 30,
+  "sinks_noise_dropped": 21,
+  "sinks_checked": 305,
+  "new_sinks": 6,
   "onchain_hours": {
    "eth": 4.0,
-   "base": 4.0,
+   "base": 3.89,
    "arbitrum": 0.01,
-   "bsc": 1.44
+   "bsc": 1.97
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 14,
-  "testnet_new": 6,
+  "testnet_hot": 11,
+  "testnet_new": 2,
   "testnets": {
-   "sepolia": 12,
+   "sepolia": 9,
    "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -39,19 +39,19 @@
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 1,
-   "polygon-amoy": 0,
+   "megaeth-testnet": 0,
+   "polygon-amoy": 1,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 8,
-  "mints_new": 1,
+  "mints_hot": 4,
+  "mints_new": 0,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 69
+  "outcome_snapshots": 39
  },
  "tokens": [
   {
@@ -59,30 +59,72 @@
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "6f2V3yfi4eJAxcqnnXKxMnzjc1DydGhEjMNU4gpcDEYz",
-    "name": "XTEN / SOL",
-    "token": "6xZ3zNozJfvkpjmzwyPwekZFbbzsMVxryHhyUevoeJPH",
+    "pool": "APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
+    "name": "SOLBRO / SOL",
+    "token": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
     "dex": "pumpswap",
-    "created_at": "2026-11-29T02:00:24Z",
-    "liquidity_usd": 125570.6917,
-    "fdv_usd": 1146664.805,
+    "created_at": "2026-11-29T20:37:33Z",
+    "liquidity_usd": 26167.8818,
+    "fdv_usd": 137799.6628,
     "mcap_usd": null,
-    "vol_24h": 41559231.4018618,
-    "buys_24h": 49410,
-    "sells_24h": 45058,
-    "buyers_24h": 4069,
-    "price_chg_24h": 305.198
+    "vol_24h": 1429047.791392,
+    "buys_24h": 20298,
+    "sells_24h": 17195,
+    "buyers_24h": 5171,
+    "price_chg_24h": 380.014
    },
    "info": {
-    "symbol": "XTEN",
-    "websites": [],
-    "twitter": "extendedapp",
+    "symbol": "SOLBRO",
+    "websites": [
+     "https://warosu.org/biz/thread/53062830#p53062830"
+    ],
+    "twitter": "early404/status/2127131472934863020",
     "telegram": null,
     "discord": null,
-    "description": "Extended",
-    "gt_score": 50.701298701298704,
-    "holder_count": 4099,
-    "top10_pct": 21.5124
+    "description": "Lets do this!",
+    "gt_score": 45.09090909090909,
+    "holder_count": 1567,
+    "top10_pct": 34.0046
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 67,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "DUwtJPMrZge9p45uV1bh7VaY1sdxxrhuToawFGH2VEgy",
+    "name": "GROKTIMUS / TSLAx",
+    "token": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+    "dex": "pumpswap",
+    "created_at": "2026-11-29T18:07:35Z",
+    "liquidity_usd": 40655.8276,
+    "fdv_usd": 193496.2389,
+    "mcap_usd": null,
+    "vol_24h": 1456295.86364259,
+    "buys_24h": 19856,
+    "sells_24h": 15311,
+    "buyers_24h": 5656,
+    "price_chg_24h": 320.46
+   },
+   "info": {
+    "symbol": "GROKTIMUS",
+    "websites": [],
+    "twitter": "GothGirlSophia/status/2127099081147228371",
+    "telegram": null,
+    "discord": null,
+    "description": "",
+    "gt_score": 35.74025974025974,
+    "holder_count": 1806,
+    "top10_pct": 30.6543
    },
    "security": {
     "source": "goplus-sol",
@@ -98,134 +140,91 @@
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0x8bcd746976885b5832bad07b4921e3f2dd1d3703",
-   "inflow_usd": 93133819,
-   "block_7d": 26472241,
-   "name": "KPK USDC LiquidLane",
-   "symbol": "KPK_USDC_LL",
-   "code_bytes": 808,
-   "decimals": 18,
-   "total_supply": 1141089.8499474349,
-   "proxy_impl": "0x41069a712facc421fe194caa59667456863a780e",
-   "code_hash": "7e83894044644d3d",
+   "address": "0x95fc37a27a2f68e3a647cdc081f0a89bb47c3012",
+   "inflow_usd": 4500000,
+   "block_7d": 26474394,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 1909,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "proxy_impl": "0xb4133552ba49dfb60da6eb5ca0102d0f94ce071f",
+   "code_hash": "592b0d890eae2a7a",
    "features": [
     "erc20",
-    "vault_4626",
-    "owner"
+    "public_mint"
    ],
-   "kind": "vault"
+   "kind": "token_public_mint"
   },
   {
    "chain": "eth",
-   "address": "0x31313494de579734fde0b9b6ce7006a92b093c3c",
-   "inflow_usd": 1777189,
-   "block_7d": 26472241,
+   "address": "0x195627f03fe2668d65c763cd39eec45b1d76c8ee",
+   "inflow_usd": 2171970,
+   "block_7d": 26474394,
    "name": "",
    "symbol": "",
-   "code_bytes": 11784,
+   "code_bytes": 8948,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "e80433a06fe6db5c",
+   "code_hash": "89c715c05b054b2e",
    "features": [
-    "vault_4626"
+    "owner"
    ],
-   "kind": "vault"
+   "kind": "other"
   },
   {
-   "chain": "arbitrum",
-   "address": "0x2df1c51e09aecf9cacb7bc98cb1742757f163df7",
-   "inflow_usd": 912101,
-   "block_7d": 526566538,
+   "chain": "eth",
+   "address": "0x4a00d2e63732932d00f3005c006141fe85000000",
+   "inflow_usd": 1885888,
+   "block_7d": 26474394,
    "name": "",
    "symbol": "",
-   "code_bytes": 19394,
+   "code_bytes": 12478,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "6e5305021ff04bba",
+   "code_hash": "f0959f1f30949844",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "eth",
+   "address": "0x9e64d18073cd8ec20e2680124d0551ba1629fa20",
+   "inflow_usd": 1739598,
+   "block_7d": 26474394,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 8224,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "d0400b86b38e42b3",
    "features": [],
    "kind": "other"
   },
   {
    "chain": "bsc",
-   "address": "0x127ee6f17df7f1570d849e094b56aca7aae14311",
-   "inflow_usd": 970046,
-   "block_7d": 135124146,
+   "address": "0xf126a1f3fd075d36e890708af58ba86482a8d6b1",
+   "inflow_usd": 377443,
+   "block_7d": 135175178,
    "name": "",
    "symbol": "",
    "code_bytes": 20024,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "35a1ba44147a5670",
+   "code_hash": "8f07c0c06150e49e",
    "features": [],
    "kind": "other"
   },
   {
    "chain": "bsc",
-   "address": "0xb778e99b2cc0be2306402d99d5b4e2f1316c6e53",
-   "inflow_usd": 906789,
-   "block_7d": 135124146,
+   "address": "0xeed752e1a225a4d9778076d4dbcb280439c96de8",
+   "inflow_usd": 341121,
+   "block_7d": 135175178,
    "name": "",
    "symbol": "",
    "code_bytes": 20024,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "0ea148bb7a1f80b5",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0xb94592864168b182ab631aaea8c2102a88fcaa87",
-   "inflow_usd": 757273,
-   "block_7d": 135124146,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 20024,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "4704af72d8fbd941",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x09c7a6fc12e07b41d6c03f2a767b25d3a573f3aa",
-   "inflow_usd": 729318,
-   "block_7d": 135124146,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 20024,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "32cd57b92a3867c6",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x31c4527ed1a0f90da4e3dd97697c0f1243c02f05",
-   "inflow_usd": 612059,
-   "block_7d": 135124146,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 20024,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "acd0aeb755885ad0",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x425a6ad807c5a7969a9934dd18a4964b24afef91",
-   "inflow_usd": 588164,
-   "block_7d": 135124146,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 20024,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "aebdedc80bf2c3d6",
+   "code_hash": "92ed174c043f7855",
    "features": [],
    "kind": "other"
   }
@@ -233,74 +232,39 @@
  "new_testnet": [
   {
    "testnet": "sepolia",
-   "address": "0x3901eda61d010f16e3f98483f70308ee6fbc6cea",
-   "users_sample": 61,
-   "txs_sample": 301,
-   "explorer": "https://sepolia.etherscan.io/address/0x3901eda61d010f16e3f98483f70308ee6fbc6cea",
+   "address": "0xef9ef302e9927b5a9312420bdcfaf2f6c7f18724",
+   "users_sample": 223,
+   "txs_sample": 1248,
+   "explorer": "https://sepolia.etherscan.io/address/0xef9ef302e9927b5a9312420bdcfaf2f6c7f18724",
    "chainid": 11155111
   },
   {
    "testnet": "sepolia",
-   "address": "0xfef9551869211c7fb4597744a0368ab4b59095cb",
-   "users_sample": 60,
-   "txs_sample": 92,
-   "explorer": "https://sepolia.etherscan.io/address/0xfef9551869211c7fb4597744a0368ab4b59095cb",
+   "address": "0x85155e7912340bbbbdb8cffa1aa9640916b51ed3",
+   "users_sample": 199,
+   "txs_sample": 700,
+   "explorer": "https://sepolia.etherscan.io/address/0x85155e7912340bbbbdb8cffa1aa9640916b51ed3",
    "chainid": 11155111
-  },
-  {
-   "testnet": "sepolia",
-   "address": "0xb128e59c3a8d0e1ad842a80c92d2c3408132a8d7",
-   "users_sample": 59,
-   "txs_sample": 170,
-   "explorer": "https://sepolia.etherscan.io/address/0xb128e59c3a8d0e1ad842a80c92d2c3408132a8d7",
-   "chainid": 11155111
-  },
-  {
-   "testnet": "sepolia",
-   "address": "0xaa33a79e5f69529606f9aa9505d614569cd76dcf",
-   "users_sample": 53,
-   "txs_sample": 95,
-   "explorer": "https://sepolia.etherscan.io/address/0xaa33a79e5f69529606f9aa9505d614569cd76dcf",
-   "chainid": 11155111
-  },
-  {
-   "testnet": "sepolia",
-   "address": "0xd20558392c3d84ee9c8e4c84801ba3802b57c359",
-   "users_sample": 34,
-   "txs_sample": 67,
-   "explorer": "https://sepolia.etherscan.io/address/0xd20558392c3d84ee9c8e4c84801ba3802b57c359",
-   "chainid": 11155111
-  },
-  {
-   "testnet": "megaeth-testnet",
-   "address": "0x13007c74518f0dedec7b8c04be91a296a643278c",
-   "users_sample": 193,
-   "txs_sample": 225,
-   "explorer": "https://www.megaexplorer.xyz/address/0x13007c74518f0dedec7b8c04be91a296a643278c",
-   "chainid": 6342
   }
  ],
- "new_mints": [
+ "new_mints": [],
+ "new_protocols": [
   {
-   "chain": "monad",
-   "address": "0xecfee1eea692ea8614b0b72b54eba4f8dba812c1",
-   "mints": 92,
-   "recipients": 92,
-   "std": "erc721",
-   "block_7d": 124499928,
-   "name": "Obsidian Terminal Zero",
-   "symbol": "OBTZ",
-   "code_bytes": 20731,
-   "decimals": 0,
-   "total_supply": 161.0,
-   "code_hash": "f76f2f48b59e6349",
-   "features": [
-    "erc20",
-    "erc721",
-    "pausable"
+   "id": "lumina-perps",
+   "name": "Lumina Perps",
+   "url": "",
+   "twitter": null,
+   "category": "Derivatives",
+   "chains": [
+    "Binance"
    ],
-   "kind": "nft"
+   "tvl": 12742.410064834277,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "bsc:0xbD75716F35a90538F9F689EaF6991d44d8170863",
+   "gecko_id": null,
+   "description": "Lumina Perps is a perpetual futures exchange on BNB Chain. User margin and LP liquidity are held in on-chain vaults, orders are matched by an off-chain engine, and every open, close and liquidation is settled on-chain in USDT against the LP vault.",
+   "listed_at": 1795985858
   }
- ],
- "new_protocols": []
+ ]
 }
