@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-03T13:24:26Z",
+ "generated_at": "2026-12-04T08:36:51Z",
  "stats": {
-  "pools": 305,
-  "new": 325,
-  "market_pass": 9,
-  "shortlisted": 4,
-  "young_rechecked": 134,
+  "pools": 323,
+  "new": 481,
+  "market_pass": 14,
+  "shortlisted": 6,
+  "young_rechecked": 260,
   "young_promoted": 0,
   "networks": 221,
-  "networks_scanned": 32,
-  "sinks_noise_dropped": 23,
-  "sinks_checked": 282,
-  "new_sinks": 8,
+  "networks_scanned": 31,
+  "sinks_noise_dropped": 19,
+  "sinks_checked": 263,
+  "new_sinks": 7,
   "onchain_hours": {
    "eth": 4.0,
-   "base": 2.75,
+   "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 1.03
+   "bsc": 1.72
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 16,
-  "testnet_new": 5,
+  "testnet_hot": 14,
+  "testnet_new": 1,
   "testnets": {
    "sepolia": 10,
    "base-sepolia": 0,
@@ -39,7 +39,7 @@
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 3,
+   "megaeth-testnet": 1,
    "polygon-amoy": 1,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
@@ -47,44 +47,128 @@
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 12,
-  "mints_new": 4,
-  "mints_chains_ok": 18,
+  "mints_hot": 14,
+  "mints_new": 2,
+  "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 112
+  "outcome_snapshots": 24
  },
  "tokens": [
+  {
+   "score": 79,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN",
+    "name": "QEPE / SOL",
+    "token": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-03T20:12:33Z",
+    "liquidity_usd": 125794.2922,
+    "fdv_usd": 2942817.40990282,
+    "mcap_usd": null,
+    "vol_24h": 2309119.65750676,
+    "buys_24h": 111584,
+    "sells_24h": 37279,
+    "buyers_24h": 13336,
+    "price_chg_24h": 999.936
+   },
+   "info": {
+    "symbol": "QEPE",
+    "websites": [
+     "https://quantumpepe.space"
+    ],
+    "twitter": "SolQepeCoin",
+    "telegram": "SolQepeCoin",
+    "discord": null,
+    "description": "A little quantum. A lot of meme energy.",
+    "gt_score": 80.4025974025974,
+    "holder_count": 11344,
+    "top10_pct": 22.0344
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 75,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+    "name": "QI / SOL",
+    "token": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-04T02:33:37Z",
+    "liquidity_usd": 109146.3904,
+    "fdv_usd": 2301888.8346268,
+    "mcap_usd": null,
+    "vol_24h": 1770544.79688623,
+    "buys_24h": 51853,
+    "sells_24h": 23587,
+    "buyers_24h": 11203,
+    "price_chg_24h": 1985.703
+   },
+   "info": {
+    "symbol": "QI",
+    "websites": [
+     "https://quantumintelligence.fun"
+    ],
+    "twitter": "QIMemeCoinX",
+    "telegram": null,
+    "discord": null,
+    "description": "Quantum Intelligence is the meme coin where superposition meets superintelligence, already thinking in every possible future at once.",
+    "gt_score": 36.23376623376623,
+    "holder_count": 4777,
+    "top10_pct": 25.1045
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
   {
    "score": 72,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
-    "name": "PQC / SOL",
-    "token": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+    "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+    "name": "Jesus / SOL",
+    "token": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
     "dex": "pumpswap",
-    "created_at": "2026-12-03T03:56:10Z",
-    "liquidity_usd": 38712.9294,
-    "fdv_usd": 239935.2670187,
+    "created_at": "2026-12-04T05:32:38Z",
+    "liquidity_usd": 37971.251,
+    "fdv_usd": 290326.736,
     "mcap_usd": null,
-    "vol_24h": 3098772.3955311,
-    "buys_24h": 39216,
-    "sells_24h": 31748,
-    "buyers_24h": 8050,
-    "price_chg_24h": 814.42
+    "vol_24h": 1218444.30506443,
+    "buys_24h": 16900,
+    "sells_24h": 12684,
+    "buyers_24h": 4047,
+    "price_chg_24h": 972.329
    },
    "info": {
-    "symbol": "PQC",
+    "symbol": "Jesus",
     "websites": [
-     "https://payday.direct/l/UH5xRLh5"
+     "https://x.com/search?q=%2522so%2520did%2520jesus%2522&src=typed_query"
     ],
-    "twitter": "watcherguru/status/2128329942144323974",
+    "twitter": "jesse_0466/status/2128648723119099935",
     "telegram": null,
     "discord": null,
-    "description": "Fees go to the holders via CASH PAYBACK using PAYDAY. Payout basket: fees buy AMZNx, ANT, MSFTx, OPENAI, GOOGLx and AAPLx and send them to holders every round.",
+    "description": "Possibly the most alpha response to an insult I’ve ever seen. This is going insanely viral. Just look at the quotes:",
     "gt_score": 69.35064935064935,
-    "holder_count": 2782,
-    "top10_pct": 27.9611
+    "holder_count": 2021,
+    "top10_pct": 27.1453
    },
    "security": {
     "source": "goplus-sol",
@@ -97,34 +181,36 @@
    }
   },
   {
-   "score": 67,
+   "score": 72,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
-    "name": "q/acc / SOL",
-    "token": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+    "pool": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+    "name": "OPCAT / WBTC",
+    "token": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
     "dex": "pumpswap",
-    "created_at": "2026-12-03T07:40:25Z",
-    "liquidity_usd": 32369.1561,
-    "fdv_usd": 209350.0849,
+    "created_at": "2026-12-03T21:20:16Z",
+    "liquidity_usd": 32676.6625,
+    "fdv_usd": 132155.6678,
     "mcap_usd": null,
-    "vol_24h": 1274843.06972721,
-    "buys_24h": 19901,
-    "sells_24h": 15135,
-    "buyers_24h": 4565,
-    "price_chg_24h": 902.72
+    "vol_24h": 1873005.47851813,
+    "buys_24h": 20440,
+    "sells_24h": 17280,
+    "buyers_24h": 5136,
+    "price_chg_24h": 242.368
    },
    "info": {
-    "symbol": "q/acc",
-    "websites": [],
-    "twitter": "asdfhgdev_pf/status/2128391319609577489",
+    "symbol": "OPCAT",
+    "websites": [
+     "https://pqc.market/coin/q/9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh"
+    ],
+    "twitter": "esotericpigeon/status/2128554984052531257",
     "telegram": null,
     "discord": null,
     "description": "",
-    "gt_score": 58.61766233766234,
-    "holder_count": 1738,
-    "top10_pct": 26.6265
+    "gt_score": 58.96103896103896,
+    "holder_count": 1379,
+    "top10_pct": 37.6025
    },
    "security": {
     "source": "goplus-sol",
@@ -137,34 +223,34 @@
    }
   },
   {
-   "score": 59,
+   "score": 66,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "AUdGvUzoWSpNCECcgR3FeoqkN6jWzq4ByQM5Aq9tMEPy",
-    "name": "Vague / SOL",
-    "token": "DvrPjezdKPXvtH7yVBA16LsWQ8f4CWsFySjZkhG3TYpo",
-    "dex": "meteora-damm-v2",
-    "created_at": "2026-12-03T13:26:33Z",
-    "liquidity_usd": 34268.0312,
-    "fdv_usd": 18144.6959,
+    "pool": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+    "name": "SQI / SOL",
+    "token": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-03T17:37:11Z",
+    "liquidity_usd": 27501.948,
+    "fdv_usd": 155307.453544193,
     "mcap_usd": null,
-    "vol_24h": 41210.3739886949,
-    "buys_24h": 174,
-    "sells_24h": 110,
-    "buyers_24h": 131,
-    "price_chg_24h": 11.397
+    "vol_24h": 517153.679753055,
+    "buys_24h": 8126,
+    "sells_24h": 4635,
+    "buyers_24h": 3045,
+    "price_chg_24h": 551.705
    },
    "info": {
-    "symbol": "Vague",
+    "symbol": "SQI",
     "websites": [],
-    "twitter": "vaguekingxbt",
+    "twitter": "SQISolana",
     "telegram": null,
     "discord": null,
-    "description": "",
-    "gt_score": 11.387012987012989,
-    "holder_count": null,
-    "top10_pct": null
+    "description": "In a world of uncertainty, a new hero emerges.\n\nSuper Quantum Inu ($SQI) — where quantum energy meets meme culture.\n\nA new dimension. A new breed. A new era. ⚛️\n\nTHE QUANTUM ERA BEGINS.",
+    "gt_score": 51.709090909090904,
+    "holder_count": 1687,
+    "top10_pct": 33.5931
    },
    "security": {
     "source": "goplus-sol",
@@ -177,74 +263,60 @@
    }
   },
   {
-   "score": 51,
+   "score": 60,
    "warnings": [
-    "no_security_data",
-    "chain_without_security_scan"
+    "no_security_data"
    ],
    "market": {
-    "network": "bittensor",
-    "pool": "0-132",
-    "name": "SN132 / TAO",
-    "token": "132",
-    "dex": "subnet-tokens",
-    "created_at": "2026-12-02T16:32:51Z",
-    "liquidity_usd": 71629.9638,
-    "fdv_usd": 63388.1573724039,
-    "mcap_usd": 63388.1573724039,
-    "vol_24h": 1526406.07842335,
-    "buys_24h": 405,
-    "sells_24h": 275,
-    "buyers_24h": 85,
-    "price_chg_24h": -23.069
+    "network": "solana",
+    "pool": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+    "name": "Jordglob / SOL",
+    "token": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-04T01:05:27Z",
+    "liquidity_usd": 23662.437,
+    "fdv_usd": 93020.572909907,
+    "mcap_usd": null,
+    "vol_24h": 3416944.48416111,
+    "buys_24h": 62787,
+    "sells_24h": 34616,
+    "buyers_24h": 10175,
+    "price_chg_24h": 216.678
    },
    "info": {
-    "symbol": "SN132",
-    "websites": [
-     "https://kitani.ai"
-    ],
-    "twitter": null,
+    "symbol": "Jordglob",
+    "websites": [],
+    "twitter": "xcad3z/status/2128653243865604293",
     "telegram": null,
-    "discord": "https://discord.com/invite/rxnd",
-    "description": "Uncensored language models for kitani.ai",
-    "gt_score": 56.292682926829265,
-    "holder_count": null,
-    "top10_pct": null
+    "discord": null,
+    "description": "",
+    "gt_score": 68.05194805194805,
+    "holder_count": 2961,
+    "top10_pct": 32.2298
    },
    "security": {
-    "source": "none",
-    "ok": false
+    "source": "goplus-sol",
+    "ok": false,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
    }
   }
  ],
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0x2ae6a0609bd5eee96806e80cd13daec3ade7aa3c",
-   "inflow_usd": 36333975,
-   "block_7d": 26499680,
+   "address": "0xda3648e238eab27f798ec5b6fe66f1a8a18d998c",
+   "inflow_usd": 10159664,
+   "block_7d": 26505681,
    "name": "",
    "symbol": "",
-   "code_bytes": 19018,
+   "code_bytes": 17474,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "d519414ac89e6a4d",
-   "features": [
-    "owner"
-   ],
-   "kind": "other"
-  },
-  {
-   "chain": "eth",
-   "address": "0x8c106eedad96553e64287a5a6839c3cc78afa3d0",
-   "inflow_usd": 14156950,
-   "block_7d": 26499680,
-   "name": "Gauntlet USDC Prime",
-   "symbol": "gtusdcp",
-   "code_bytes": 21808,
-   "decimals": 18,
-   "total_supply": 78255440.92828569,
-   "code_hash": "80c0341311dfa607",
+   "code_hash": "c49341e1fc016004",
    "features": [
     "erc20",
     "vault_4626",
@@ -253,221 +325,146 @@
    "kind": "vault"
   },
   {
-   "chain": "arbitrum",
-   "address": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
-   "inflow_usd": 405130,
-   "block_7d": 527345838,
+   "chain": "base",
+   "address": "0xcade13c7a8b6bd3d4d60b5cc84d78897831db655",
+   "inflow_usd": 1582461,
+   "block_7d": 62895503,
    "name": "",
    "symbol": "",
-   "code_bytes": 24009,
+   "code_bytes": 20024,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "0b00585ef584e368",
+   "code_hash": "5298025acf6b31e2",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "base",
+   "address": "0x2075b23d0e1ff30ea28418db153000eb830b56d5",
+   "inflow_usd": 1367275,
+   "block_7d": 62895503,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 11461,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "a5af1dd773ed7449",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0xb672f0049f845fbdecdcdda1e8f16aad0a094ff2",
+   "inflow_usd": 1057109,
+   "block_7d": 136006288,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 151,
+   "proxy_impl": "0xbebabbd1c85538f724114f60c165f0767fd95bfc",
+   "code_hash": "c75131a0547f6af3",
+   "features": [
+    "erc20",
+    "vault_4626",
+    "owner"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "bsc",
+   "address": "0x43d5cf72cf17e843b53322f47ff2d637fd5b7c5a",
+   "inflow_usd": 668703,
+   "block_7d": 136006288,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 19810,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "3f7256fb4c3c782b",
    "features": [
     "owner"
    ],
    "kind": "other"
   },
   {
-   "chain": "arbitrum",
-   "address": "0x3cbfb4798dca08ed86e39d9ab81e2b1fe3479e7a",
-   "inflow_usd": 328986,
-   "block_7d": 527345838,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 45,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "clone": true,
-   "proxy_impl": "0x73e7af13ef172f13d8fefebfd90c7a6530096344",
-   "code_hash": "797b66f7221fdbde",
+   "chain": "bsc",
+   "address": "0xeca88125a5adbe82614ffc12d0db554e2e2867c8",
+   "inflow_usd": 664487,
+   "block_7d": 136006288,
+   "name": "Venus USDC",
+   "symbol": "vUSDC",
+   "code_bytes": 4744,
+   "decimals": 8,
+   "total_supply": 1162654766.0472813,
+   "code_hash": "263ede30fd218693",
    "features": [
     "erc20",
-    "lending",
-    "owner"
+    "public_mint",
+    "lending"
    ],
    "kind": "lending"
   },
   {
    "chain": "bsc",
-   "address": "0x578ca3f5e9bfe84d8a7df0541625f6bb0b64ef65",
-   "inflow_usd": 3093403,
-   "block_7d": 135855284,
+   "address": "0xf76d9cfd08df91491680313b1a5b44307129cda9",
+   "inflow_usd": 588718,
+   "block_7d": 136006288,
    "name": "",
    "symbol": "",
-   "code_bytes": 24062,
+   "code_bytes": 170,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "eee2709926df7114",
-   "features": [
-    "owner"
-   ],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x830c726c3f6413154609a9f42e48647d66416510",
-   "inflow_usd": 828760,
-   "block_7d": 135855284,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 24328,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "8c920653e55fc8c4",
-   "features": [
-    "owner"
-   ],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x9ba360087075a4cef548eed71eed197bf4cfa4e2",
-   "inflow_usd": 763883,
-   "block_7d": 135855284,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 12351,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "e0e16a14f12ba411",
+   "proxy_impl": "0xc1d3a2f48f1c025f80e32a54a4000a73633cacef",
+   "code_hash": "2402571e18967c53",
    "features": [
     "erc20",
     "public_mint"
    ],
    "kind": "token_public_mint"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x471d618ed2a4ccaa7def01d9804321038617d30c",
-   "inflow_usd": 492772,
-   "block_7d": 135855284,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 3283,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "b684710f96dc780f",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
   }
  ],
  "new_testnet": [
   {
    "testnet": "sepolia",
-   "address": "0x6f9ca5693ca4caba580b8039d5f65569fc35d450",
-   "users_sample": 147,
-   "txs_sample": 244,
-   "explorer": "https://sepolia.etherscan.io/address/0x6f9ca5693ca4caba580b8039d5f65569fc35d450",
+   "address": "0x526c9be23605fb5a1e04ce37f44861b0c39907e1",
+   "users_sample": 28,
+   "txs_sample": 39,
+   "explorer": "https://sepolia.etherscan.io/address/0x526c9be23605fb5a1e04ce37f44861b0c39907e1",
    "chainid": 11155111
-  },
-  {
-   "testnet": "sepolia",
-   "address": "0x4eef93356089c7997528b764cbd937416c259d61",
-   "users_sample": 103,
-   "txs_sample": 174,
-   "explorer": "https://sepolia.etherscan.io/address/0x4eef93356089c7997528b764cbd937416c259d61",
-   "chainid": 11155111
-  },
-  {
-   "testnet": "sepolia",
-   "address": "0xd84f3e943811cb2a9bebf1a653ad6f4b8539de4c",
-   "users_sample": 87,
-   "txs_sample": 176,
-   "explorer": "https://sepolia.etherscan.io/address/0xd84f3e943811cb2a9bebf1a653ad6f4b8539de4c",
-   "chainid": 11155111
-  },
-  {
-   "testnet": "sepolia",
-   "address": "0x910ccee98f2b6e54ed893b419d62722e74fd6ede",
-   "users_sample": 79,
-   "txs_sample": 159,
-   "explorer": "https://sepolia.etherscan.io/address/0x910ccee98f2b6e54ed893b419d62722e74fd6ede",
-   "chainid": 11155111
-  },
-  {
-   "testnet": "megaeth-testnet",
-   "address": "0x70606ee4f9cba718de497c60f7ed66286f4b749d",
-   "users_sample": 191,
-   "txs_sample": 517,
-   "explorer": "https://www.megaexplorer.xyz/address/0x70606ee4f9cba718de497c60f7ed66286f4b749d",
-   "chainid": 6342
   }
  ],
  "new_mints": [
   {
    "chain": "ink",
-   "address": "0x997dfae03ba682f979a3379b6e382629d76c82e9",
-   "mints": 256,
-   "recipients": 256,
+   "address": "0x1195cf65f83b3a5768f3c496d3a05ad6412c64b7",
+   "mints": 25,
+   "recipients": 25,
    "std": "erc721",
-   "block_7d": 62202115,
-   "name": "777.bunnz",
-   "symbol": "777",
-   "code_bytes": 45,
+   "block_7d": 62271261,
+   "name": "Layer3 CUBE",
+   "symbol": "CUBE",
+   "code_bytes": 183,
    "decimals": 0,
-   "total_supply": 1622.0,
-   "clone": true,
-   "proxy_impl": "0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a",
-   "code_hash": "47ae1ed82b5362ea",
+   "total_supply": 0.0,
+   "proxy_impl": "0x56755ba2307284d6878015499373430cda5aa597",
+   "code_hash": "d6e09bdcbe6c9c91",
    "features": [
     "erc20",
-    "erc721",
-    "owner"
+    "erc721"
    ],
    "kind": "nft"
   },
   {
-   "chain": "ink",
-   "address": "0xcaae49fb7f74ccfbe8a05e6104b01c097a78789f",
-   "mints": 21,
-   "recipients": 20,
-   "std": "erc20",
-   "block_7d": 62202115,
-   "name": "Balanced Yield USDC",
-   "symbol": "balancedUSDC",
-   "code_bytes": 7514,
-   "decimals": 6,
-   "total_supply": 20795388.991502,
-   "code_hash": "a22f3829b8658b84",
-   "features": [
-    "erc20",
-    "owner"
-   ],
-   "kind": "token"
-  },
-  {
    "chain": "monad",
-   "address": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
-   "mints": 33,
-   "recipients": 33,
+   "address": "0x80017bf0f793ebbe9679cd61ff0e395b62cabb59",
+   "mints": 76,
+   "recipients": 57,
    "std": "erc20",
-   "block_7d": 125590198,
-   "name": "USDC",
-   "symbol": "USDC",
-   "code_bytes": 1798,
-   "decimals": 6,
-   "total_supply": 161554127.126627,
-   "code_hash": "fb5dd40f78379d50",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "monad",
-   "address": "0x78999cc96d2ba0341588c60ccb0e91c6c33cf371",
-   "mints": 42,
-   "recipients": 29,
-   "std": "erc20",
-   "block_7d": 125590198,
-   "name": "Hyperithm USDC Apex",
-   "symbol": "hyperUSDCa",
+   "block_7d": 125819233,
+   "name": "August USDC V2",
+   "symbol": "AugustUSDCv2",
    "code_bytes": 21808,
    "decimals": 18,
-   "total_supply": 22192912.95450095,
+   "total_supply": 17981998.35171041,
    "code_hash": "6d6294470e99853d",
    "features": [
     "erc20",
@@ -479,21 +476,171 @@
  ],
  "new_protocols": [
   {
-   "id": "backyard-finance",
-   "name": "Backyard Finance",
+   "id": "comfy-dex",
+   "name": "Comfy DEX",
    "url": "",
-   "twitter": "backyard_fi",
-   "category": "Onchain Capital Allocator",
+   "twitter": "ComfyDotFun",
+   "category": "Dexs",
    "chains": [
-    "Solana"
+    "0G"
    ],
-   "tvl": 1658364.4464730902,
+   "tvl": 397833.5622828831,
    "audits": "0",
    "audit_links": null,
    "token_address": null,
    "gecko_id": null,
-   "description": "Backyard Finance lets yield providers and risk curators launch vaults on Solana, and users merge them into their own diversified strategies, managed manually or on autopilot from one dashboard.",
-   "listed_at": 1796254950
+   "description": "Spot exchange on 0G for listed pairs such as iAI/0G and USDZ/0G, on Comfy's own PancakeSwap Infinity pools.",
+   "listed_at": 1796361053
+  },
+  {
+   "id": "comfy-launchpad",
+   "name": "Comfy Launchpad",
+   "url": "",
+   "twitter": "ComfyDotFun",
+   "category": "Launchpad",
+   "chains": [
+    "0G"
+   ],
+   "tvl": 78731.88181920974,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Launch a token on 0G in one transaction and trade it immediately, with no bonding curve and no migration.",
+   "listed_at": 1796361048
+  },
+  {
+   "id": "regents-autolaunch",
+   "name": "Regents Autolaunch",
+   "url": "",
+   "twitter": "regents_sh",
+   "category": "Launchpad",
+   "chains": [
+    "Base",
+    "Robinhood Chain"
+   ],
+   "tvl": 22852.72670568305,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "base:0x6f89bcA4eA5931EdFCB09786267b251DeE752b07",
+   "gecko_id": null,
+   "description": "Non-custodial onchain stock offerings, Base <-> Robinhood tokenized equity trading & spreads, weekly Base Covered Calls (CoveredCallsV2), Isolated After-Hours Exposure (ExposureFactoryV1), Multi-Protocol Earn, and fair-price Uniswap CCA launches with permanently locked Uniswap v4 LP.",
+   "listed_at": 1796361759
+  },
+  {
+   "id": "fill",
+   "name": "Fill",
+   "url": "",
+   "twitter": "filldotrun",
+   "category": "Launchpad",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 6453.133887002456,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Fill is a Solana attention marketplace for creator ad placements and a launchpad that seeds Meteora DLMM pools.",
+   "listed_at": 1796324819
+  },
+  {
+   "id": "perma",
+   "name": "Perma",
+   "url": "",
+   "twitter": null,
+   "category": "Options",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl": 125.49509211393949,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "BTC leverage on HyperEVM with no liquidation price. Trade 10x to 100x; the most you can lose is your stake. Positions are everlasting options: a funding rate replaces liquidations, and one pool takes the other side and hedges on Hyperliquid perps.",
+   "listed_at": 1796361557
+  },
+  {
+   "id": "lotus",
+   "name": "Lotus",
+   "url": "",
+   "twitter": "lotusfi_",
+   "category": "Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl": 10.850773474269738,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Lotus is a lending protocol that prices risk on a curve. Every level of risk has its own rate, all within one market.",
+   "listed_at": 1796317058
+  },
+  {
+   "id": "lengo",
+   "name": "Lengo",
+   "url": "",
+   "twitter": "Lengoapp",
+   "category": "Lending",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 7.089185804502275,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "robinhood:0xc256e0fb1f93164b8e499746bba593a8e40a7eef",
+   "gecko_id": null,
+   "description": "Lengo is a cross-chain lending protocol with isolated markets on Robinhood Chain. Users borrow USDG against crypto and tokenized stock collateral, with collateral and repayments routed across other chains.",
+   "listed_at": 1796314417
+  },
+  {
+   "id": "kinlend",
+   "name": "Kinlend",
+   "url": "",
+   "twitter": null,
+   "category": "Lending",
+   "chains": [
+    "Elysium Kinetiq"
+   ],
+   "tvl": 0.011451731047615998,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Isolated lending markets on Elysium built on Morpho Blue. Borrow USDC against HYPE, kHYPE, ETH, Elysium tokens and tokenized stocks, or earn yield in curated vaults.",
+   "listed_at": 1796361316
+  },
+  {
+   "id": "whenly-perps",
+   "name": "Whenly Perps",
+   "url": "https://whenly.trade",
+   "twitter": "whenly_trade",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Whenly Perps is a Hyperliquid perpetual futures trading interface offering automated trading rules, market analytics and access to HIP-3 markets.",
+   "listed_at": 1796343142
+  },
+  {
+   "id": "glowing-futures-inc.",
+   "name": "Glowing Futures Inc.",
+   "url": "",
+   "twitter": "GlowingFutures",
+   "category": "Onchain Capital Allocator",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "robinhood:0xA8614a2307c7Abb82Db0AB5193391deD5Beb6eF9",
+   "gecko_id": null,
+   "description": "A GlazeCorp fund on Robinhood Chain. Miners pay USDG to hold the CAPS mine; the fund's share buys tokenized stocks, CAPS buybacks and liquidity that CAPS holders can redeem pro rata.",
+   "listed_at": 1796361691
   }
  ]
 }
