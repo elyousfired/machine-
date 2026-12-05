@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-05T09:03:15Z",
+ "generated_at": "2026-12-05T17:58:20Z",
  "stats": {
-  "pools": 323,
-  "new": 773,
-  "market_pass": 7,
-  "shortlisted": 4,
-  "young_rechecked": 553,
-  "young_promoted": 1,
+  "pools": 333,
+  "new": 848,
+  "market_pass": 5,
+  "shortlisted": 1,
+  "young_rechecked": 617,
+  "young_promoted": 0,
   "networks": 221,
-  "networks_scanned": 31,
-  "sinks_noise_dropped": 16,
-  "sinks_checked": 264,
-  "new_sinks": 8,
+  "networks_scanned": 29,
+  "sinks_noise_dropped": 12,
+  "sinks_checked": 275,
+  "new_sinks": 6,
   "onchain_hours": {
    "eth": 4.0,
    "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 1.33
+   "bsc": 1.79
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 14,
-  "testnet_new": 0,
+  "testnet_hot": 12,
+  "testnet_new": 1,
   "testnets": {
-   "sepolia": 10,
-   "base-sepolia": 1,
+   "sepolia": 7,
+   "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
    "bsc-testnet": 0,
@@ -40,181 +40,53 @@
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
    "megaeth-testnet": 0,
-   "polygon-amoy": 1,
+   "polygon-amoy": 3,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 9,
-  "mints_new": 0,
+  "mints_hot": 13,
+  "mints_new": 1,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 34
+  "outcome_snapshots": 116
  },
  "tokens": [
   {
-   "score": 76,
+   "score": 75,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
-    "name": "QAURA / SOL",
-    "token": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+    "pool": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+    "name": "FEPE / SOL",
+    "token": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
     "dex": "pumpswap",
-    "created_at": "2026-12-05T02:40:38Z",
-    "liquidity_usd": 116283.1108,
-    "fdv_usd": 2905312.15422621,
+    "created_at": "2026-12-04T17:17:35Z",
+    "liquidity_usd": 32520.3856,
+    "fdv_usd": 268139.7008,
     "mcap_usd": null,
-    "vol_24h": 2218193.49283536,
-    "buys_24h": 60703,
-    "sells_24h": 46314,
-    "buyers_24h": 13324,
-    "price_chg_24h": 3860.631
+    "vol_24h": 284191.832458144,
+    "buys_24h": 3437,
+    "sells_24h": 1906,
+    "buyers_24h": 1351,
+    "price_chg_24h": 1436.342
    },
    "info": {
-    "symbol": "QAURA",
-    "websites": [
-     "https://qaurameme.space"
-    ],
-    "twitter": "qaurameme",
-    "telegram": null,
-    "discord": null,
-    "description": "Everyone's out here farming aura points",
-    "gt_score": 62.985,
-    "holder_count": 10896,
-    "top10_pct": 10.6086
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 69,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
-    "name": "OPCAT / WBTC",
-    "token": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-    "dex": "pumpswap",
-    "created_at": "2026-12-03T21:46:48Z",
-    "liquidity_usd": 72828.9176,
-    "fdv_usd": 678287.597929602,
-    "mcap_usd": null,
-    "vol_24h": 1186801.83346552,
-    "buys_24h": 8454,
-    "sells_24h": 5852,
-    "buyers_24h": 2616,
-    "price_chg_24h": 2498.772
-   },
-   "info": {
-    "symbol": "OPCAT",
-    "websites": [
-     "https://etchy.fun/rune/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH"
-    ],
-    "twitter": null,
-    "telegram": null,
-    "discord": null,
-    "description": "",
-    "gt_score": 61.81818181818181,
-    "holder_count": 1073,
-    "top10_pct": 33.2052
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 68,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
-    "name": "P=NIS / SOL",
-    "token": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-05T00:35:16Z",
-    "liquidity_usd": 57765.1136,
-    "fdv_usd": 560518.614636786,
-    "mcap_usd": null,
-    "vol_24h": 6435583.81419828,
-    "buys_24h": 93036,
-    "sells_24h": 63042,
-    "buyers_24h": 13219,
-    "price_chg_24h": 2233.3
-   },
-   "info": {
-    "symbol": "P=NIS",
+    "symbol": "FEPE",
     "websites": [],
-    "twitter": "beffjezos/status/2129010843090358287",
-    "telegram": null,
+    "twitter": "pumpfepe",
+    "telegram": "pumpfepe",
     "discord": null,
-    "description": "Deployed using https://j7tracker.io",
-    "gt_score": 72.72727272727273,
-    "holder_count": 5192,
-    "top10_pct": 18.824
+    "description": "Pump Quantum Fepe ($QFEPE) is the ultimate fusion of degen meme culture and subatomic absurdity. Born from the collapse of Schrödinger’s chart, $QFEPE exists in a state of quantum superposition—simultaneously pumping and mooning until observed by paper hands. No complex roadmaps, no empty promises—just pure, unadulterated quantum hype powered by the community.",
+    "gt_score": 28.631175324675322,
+    "holder_count": 1004,
+    "top10_pct": 47.4919
    },
    "security": {
     "source": "goplus-sol",
     "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 67,
-   "warnings": [
-    "no_security_data"
-   ],
-   "market": {
-    "network": "solana",
-    "pool": "2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
-    "name": "QBTC / SOL",
-    "token": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-05T03:35:56Z",
-    "liquidity_usd": 52996.7537,
-    "fdv_usd": 655590.532230386,
-    "mcap_usd": null,
-    "vol_24h": 1022864.93854794,
-    "buys_24h": 54472,
-    "sells_24h": 31974,
-    "buyers_24h": 10337,
-    "price_chg_24h": 616.529
-   },
-   "info": {
-    "symbol": "QBTC",
-    "websites": [
-     "https://x.com/toly/status/2128978309073768719"
-    ],
-    "twitter": "toly/status/2128978309073768719",
-    "telegram": null,
-    "discord": null,
-    "description": "Quantum Resistant Bitcoin",
-    "gt_score": 34.15584415584415,
-    "holder_count": 4545,
-    "top10_pct": 26.6877
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": false,
     "mintable": false,
     "freezable": false,
     "closable": false,
@@ -226,209 +98,136 @@
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0xedee08b242d4cd94127cec8a4c334cd2d0ca3f65",
-   "inflow_usd": 20736778,
-   "block_7d": 26512735,
+   "address": "0xbeefb9f61cc44895d8aec381373555a64191a9c4",
+   "inflow_usd": 9273432,
+   "block_7d": 26515434,
+   "name": "Vault Bridge USDC",
+   "symbol": "vbshUSDC",
+   "code_bytes": 19730,
+   "decimals": 18,
+   "total_supply": 9012760.939438606,
+   "code_hash": "53519fc67c4b58df",
+   "features": [
+    "erc20",
+    "vault_4626",
+    "owner"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0x6a322cf098a7df441781d9e4ffe598c3f997ac43",
+   "inflow_usd": 6757192,
+   "block_7d": 26515434,
    "name": "",
    "symbol": "",
    "code_bytes": 11784,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "3e7cf09086a2bb64",
+   "code_hash": "51b81cca46901abf",
    "features": [
     "vault_4626"
    ],
    "kind": "vault"
   },
   {
-   "chain": "eth",
-   "address": "0xc207d3f66537d7f66456808379a0e560cf20da36",
-   "inflow_usd": 13362787,
-   "block_7d": 26512735,
-   "name": "RockawayX Confidential RWA USDC",
-   "symbol": "roxcUSDC",
-   "code_bytes": 21808,
-   "decimals": 18,
-   "total_supply": 9820563.992036346,
-   "code_hash": "80c0341311dfa607",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0x974c8fbf4fd795f66b85b73ebc988a51f1a040a9",
-   "inflow_usd": 10474089,
-   "block_7d": 26512735,
-   "name": "Hakutora USDC",
-   "symbol": "hUSDC",
-   "code_bytes": 19730,
-   "decimals": 18,
-   "total_supply": 10435263.527848601,
-   "code_hash": "e3dbf0c054a231c9",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "owner"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0xe3d41d19564922c9952f692c5dd0563030f5f2ef",
-   "inflow_usd": 6551082,
-   "block_7d": 26512735,
+   "chain": "bsc",
+   "address": "0xf621c16404bfec2bbf902292124952868c971fa2",
+   "inflow_usd": 1355224,
+   "block_7d": 136273487,
    "name": "",
    "symbol": "",
-   "code_bytes": 20743,
+   "code_bytes": 22186,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "fa5cfc579a451551",
+   "code_hash": "9c9086cc84d2c221",
    "features": [
     "owner"
    ],
    "kind": "other"
   },
   {
-   "chain": "eth",
-   "address": "0x516ecd770f9b6420e77cedd80ea7052ae65bf835",
-   "inflow_usd": 5211836,
-   "block_7d": 26512735,
+   "chain": "bsc",
+   "address": "0x138eb30f73bc423c6455c53df6d89cb01d9ebc63",
+   "inflow_usd": 536565,
+   "block_7d": 136273487,
    "name": "",
    "symbol": "",
-   "code_bytes": 11784,
+   "code_bytes": 23741,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "afacc2679b52fdbf",
-   "features": [
-    "vault_4626"
-   ],
-   "kind": "vault"
-  },
-  {
-   "chain": "eth",
-   "address": "0xa71d08a159258553a5ac190d60fa919425ff02ea",
-   "inflow_usd": 4826636,
-   "block_7d": 26512735,
-   "name": "Hakutora USDT",
-   "symbol": "hUSDT",
-   "code_bytes": 19730,
-   "decimals": 18,
-   "total_supply": 4564315.03509929,
-   "code_hash": "ad764300f3e0582d",
+   "code_hash": "118f513f0faebc9e",
    "features": [
     "erc20",
-    "vault_4626",
+    "public_mint",
     "owner"
    ],
-   "kind": "vault"
+   "kind": "token_public_mint"
   },
   {
-   "chain": "base",
-   "address": "0x2a3e3676f3cdbd88ae3cd3aa69a6309a45e721b2",
-   "inflow_usd": 742377,
-   "block_7d": 63336226,
+   "chain": "bsc",
+   "address": "0xa0377ab664fdd368adc3214a947a429f42e10939",
+   "inflow_usd": 462798,
+   "block_7d": 136273487,
    "name": "",
    "symbol": "",
-   "code_bytes": 20024,
+   "code_bytes": 9126,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "4319c620e5ed14e8",
+   "code_hash": "513f517bcf8979d8",
    "features": [],
    "kind": "other"
   },
   {
    "chain": "bsc",
-   "address": "0x21f090321ee9ef448686cd58eee84b11c1c53081",
-   "inflow_usd": 526385,
-   "block_7d": 136203598,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 23274,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "881e3de17b1702c9",
+   "address": "0x8a06ac91265dbebe6d4606f45b10993e9a571869",
+   "inflow_usd": 434837,
+   "block_7d": 136273487,
+   "name": "Lista USDC Vault",
+   "symbol": "lisUSDC",
+   "code_bytes": 130,
+   "decimals": 18,
+   "total_supply": 2481312.255397832,
+   "proxy_impl": "0x713a7e23cff5016a479b079e48b575818a3fcc95",
+   "code_hash": "2cc29852dbeae0d3",
    "features": [
     "erc20",
-    "public_mint",
-    "lending",
-    "dex_pair",
-    "owner"
+    "vault_4626"
    ],
-   "kind": "lending"
+   "kind": "vault"
   }
  ],
- "new_testnet": [],
- "new_mints": [],
- "new_protocols": [
+ "new_testnet": [
   {
-   "id": "lido-lend",
-   "name": "Lido Lend",
-   "url": "https://lend.lido.fi/",
-   "twitter": "LidoFinance",
-   "category": "Lending",
-   "chains": [
-    "Ethereum"
-   ],
-   "tvl": 2169677.068059962,
-   "audits": "2",
-   "audit_links": [
-    "https://docs.lido.fi/lend/audits/"
-   ],
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Lido Lend is a lending protocol of isolated markets built on a fork of Morpho Blue. Lenders supply a loan token and borrowers borrow it against a single collateral token, with the market fee going to the Lido DAO.",
-   "listed_at": 1796442889
-  },
-  {
-   "id": "glowing-futures-inc",
-   "name": "Glowing Futures Inc",
-   "url": "",
-   "twitter": "GlowingFutures",
-   "category": "Onchain Capital Allocator",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": "robinhood:0xA8614a2307c7Abb82Db0AB5193391deD5Beb6eF9",
-   "gecko_id": null,
-   "description": "A GlazeCorp fund on Robinhood Chain. Miners pay USDG to hold the CAPS mine; the fund's share buys tokenized stocks, CAPS buybacks and liquidity that CAPS holders can redeem pro rata.",
-   "listed_at": 1796361691
-  },
-  {
-   "id": "layerzero-atlas",
-   "name": "LayerZero ATLAS",
-   "url": "https://atlas.layerzero.network/",
-   "twitter": "LayerZero_Core",
-   "category": "Derivatives",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "LayerZero ATLAS is an order book exchange for perpetual futures and spot markets, running as a zone of LayerZero's Zero chain with USDT margin.",
-   "listed_at": 1796449830
-  },
-  {
-   "id": "raydium-pool-creation",
-   "name": "Raydium Pool Creation",
-   "url": "https://raydium.io",
-   "twitter": "RaydiumProtocol",
-   "category": "Dexs",
-   "chains": [],
-   "tvl": null,
-   "audits": "2",
-   "audit_links": [
-    "https://hashex.org/audits/raydium/"
-   ],
-   "token_address": "solana:4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "gecko_id": null,
-   "description": "Flat SOL fee Raydium charges users to create a CPMM or AMM v4 liquidity pool, paid to the protocol multisig.",
-   "listed_at": 1796450708
+   "testnet": "sepolia",
+   "address": "0xc3136b507d455743e7c69984c51fc2e7da598b30",
+   "users_sample": 101,
+   "txs_sample": 141,
+   "explorer": "https://sepolia.etherscan.io/address/0xc3136b507d455743e7c69984c51fc2e7da598b30",
+   "chainid": 11155111
   }
- ]
+ ],
+ "new_mints": [
+  {
+   "chain": "sonic",
+   "address": "0x668a40db6170979b483eaa77e27cc4c82f48246d",
+   "mints": 1549,
+   "recipients": 400,
+   "std": "erc721",
+   "block_7d": 82971985,
+   "name": "Todai Yokais",
+   "symbol": "YOKAI",
+   "code_bytes": 13127,
+   "decimals": 0,
+   "total_supply": 1549.0,
+   "code_hash": "cd1e9aa1cbbb59b6",
+   "features": [
+    "erc20",
+    "erc721",
+    "owner"
+   ],
+   "kind": "nft"
+  }
+ ],
+ "new_protocols": []
 }
