@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-04T17:57:20Z",
+ "generated_at": "2026-12-05T00:57:26Z",
  "stats": {
-  "pools": 337,
-  "new": 527,
-  "market_pass": 8,
-  "shortlisted": 4,
-  "young_rechecked": 300,
+  "pools": 327,
+  "new": 684,
+  "market_pass": 5,
+  "shortlisted": 3,
+  "young_rechecked": 465,
   "young_promoted": 1,
   "networks": 221,
   "networks_scanned": 31,
-  "sinks_noise_dropped": 20,
-  "sinks_checked": 241,
-  "new_sinks": 4,
+  "sinks_noise_dropped": 17,
+  "sinks_checked": 277,
+  "new_sinks": 7,
   "onchain_hours": {
    "eth": 4.0,
-   "base": 2.0,
+   "base": 3.81,
    "arbitrum": 0.01,
-   "bsc": 1.07
+   "bsc": 1.74
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 22,
+  "testnet_hot": 16,
   "testnet_new": 0,
   "testnets": {
-   "sepolia": 18,
+   "sepolia": 13,
    "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -40,105 +40,53 @@
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
    "megaeth-testnet": 0,
-   "polygon-amoy": 2,
+   "polygon-amoy": 1,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 10,
-  "mints_new": 2,
+  "mints_hot": 16,
+  "mints_new": 3,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 117
+  "outcome_snapshots": 25
  },
  "tokens": [
   {
-   "score": 82,
-   "warnings": [],
-   "market": {
-    "network": "eth",
-    "pool": "0x952549ae5be9a508e2211f461f8302fb7cf819f5737157b1af3342003a88188b",
-    "name": "NIO / ETH",
-    "token": "0x55ef2fb044bd6cd3778091e92c0a03b46e7cd5bf",
-    "dex": "uniswap-v4-ethereum",
-    "created_at": "2026-12-04T05:05:47Z",
-    "liquidity_usd": 187485.6813,
-    "fdv_usd": 5809056.985,
-    "mcap_usd": null,
-    "vol_24h": 1171123.7615229,
-    "buys_24h": 1225,
-    "sells_24h": 337,
-    "buyers_24h": 469,
-    "price_chg_24h": 87423.898
-   },
-   "info": {
-    "symbol": "NIO",
-    "websites": [
-     "https://niggaitsover.vip"
-    ],
-    "twitter": "NiggaOver_Coin",
-    "telegram": "NiggaOver_Coin",
-    "discord": null,
-    "description": "Nigga, Its Over!",
-    "gt_score": 72.06349206349208,
-    "holder_count": 477,
-    "top10_pct": 24.2379
-   },
-   "security": {
-    "source": "goplus-evm",
-    "ok": true,
-    "honeypot": false,
-    "open_source": true,
-    "proxy": false,
-    "mintable": false,
-    "hidden_owner": false,
-    "take_back_ownership": false,
-    "pausable": false,
-    "cannot_sell_all": false,
-    "blacklist": false,
-    "buy_tax": 0.0,
-    "sell_tax": 0.0,
-    "owner": null,
-    "creator_pct": 0.0,
-    "lp_locked_pct": 1.0,
-    "holder_count": "474"
-   }
-  },
-  {
-   "score": 71,
+   "score": 69,
    "warnings": [
     "lp_not_locked"
    ],
    "market": {
-    "network": "eth",
-    "pool": "0x1288626e9c03d509c0b3608ff21cb5326a53015217a985371f8ab202aeafa017",
-    "name": "Jesus / ETH",
-    "token": "0x5e49e400d9beb90ad7a8181d6c5f225a10a78c1d",
-    "dex": "uniswap-v4-ethereum",
-    "created_at": "2026-12-04T07:14:23Z",
-    "liquidity_usd": 100794.7917,
-    "fdv_usd": 1689001.039,
+    "network": "base",
+    "pool": "0x467a2d920ea2babe7fa125acc6c0278f4994475fa19b6f901f3ab887ae6bcec0",
+    "name": "ANTS / ETH",
+    "token": "0x25157582e96bc70344b92c402e29f5196e1c47d9",
+    "dex": "uniswap-v4-base",
+    "created_at": "2026-12-04T17:22:17Z",
+    "liquidity_usd": 109953.9673,
+    "fdv_usd": 2252470.237,
     "mcap_usd": null,
-    "vol_24h": 432890.25816814,
-    "buys_24h": 961,
-    "sells_24h": 365,
-    "buyers_24h": 462,
-    "price_chg_24h": 59877.257
+    "vol_24h": 3480889.61042072,
+    "buys_24h": 5549,
+    "sells_24h": 6792,
+    "buyers_24h": 2500,
+    "price_chg_24h": 7173.317
    },
    "info": {
-    "symbol": "Jesus",
+    "symbol": "ANTS",
     "websites": [
-     "https://www.sodidjesus.lol"
+     "https://antseed.com"
     ],
-    "twitter": "SoDidJesusGod",
-    "telegram": "SoDidJesusGod",
+    "twitter": "antseed",
+    "telegram": null,
     "discord": null,
-    "description": "The most alpha reply ever posted, now a coin. Small circle, loyal seats, nothing to prove.",
-    "gt_score": 68.38095238095238,
-    "holder_count": 406,
-    "top10_pct": 9.047
+    "description": "The largest AI provider in the world will be all of us\r\n",
+    "gt_score": 75.82089552238806,
+    "holder_count": 1395,
+    "top10_pct": 5.4056
    },
    "security": {
     "source": "goplus-evm",
@@ -157,78 +105,91 @@
     "owner": null,
     "creator_pct": 0.0,
     "lp_locked_pct": 0,
-    "holder_count": "399"
+    "holder_count": "1395"
    }
   },
   {
-   "score": 67,
-   "warnings": [],
+   "score": 62,
+   "warnings": [
+    "proxy_upgradeable",
+    "lp_not_locked"
+   ],
    "market": {
-    "network": "solana",
-    "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-    "name": "Suzy / SOL",
-    "token": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-04T12:30:50Z",
-    "liquidity_usd": 38422.5,
-    "fdv_usd": 287749.177787385,
-    "mcap_usd": null,
-    "vol_24h": 1781597.43960576,
-    "buys_24h": 20069,
-    "sells_24h": 16481,
-    "buyers_24h": 4655,
-    "price_chg_24h": -9.414
+    "network": "cro",
+    "pool": "0xfbf0ba42d079e9d7000dddf8d95c5219a39bd940",
+    "name": "CDCBTC / USDC",
+    "token": "0x2e53c5586e12a99d4cae366e9fc5c14fe9c6495d",
+    "dex": "vvs",
+    "created_at": "2026-12-04T10:47:54Z",
+    "liquidity_usd": 224656.2111,
+    "fdv_usd": 7717549.3577894,
+    "mcap_usd": 7717549.3577894,
+    "vol_24h": 31212.6325457411,
+    "buys_24h": 205,
+    "sells_24h": 519,
+    "buyers_24h": 121,
+    "price_chg_24h": -13.575
    },
    "info": {
-    "symbol": "Suzy",
-    "websites": [],
-    "twitter": "moodengsol/status/2128829081542373574",
+    "symbol": "CDCBTC",
+    "websites": [
+     "http://crypto.com/cdcbtc"
+    ],
+    "twitter": null,
     "telegram": null,
     "discord": null,
-    "description": "",
-    "gt_score": 61.71,
-    "holder_count": 1681,
-    "top10_pct": 22.9405
+    "description": "What is CDCBTC? \n\nCrypto.com Wrapped BTC (CDCBTC) is a token backed 1:1 by native BTC in Crypto.com’s custody, with the underlying BTC held in Crypto.com’s cold storage. CDCBTC allows bitcoin holders to access decentralised finance (DeFi) applications on chain. Eligible Crypto.com users can obtain CDCBTC by withdrawing their native BTC from the platform to a supported non-BTC chain and swap CDCBTC for native BTC by depositing CDCBTC into their Crypto.com wallet.\n\nThe Case for CDCBTC\n\nBitcoin’s DeFi utilities on its native chain are limited because of a lack of smart contract functionality and compatibility with other chains. Several wrapped BTC products have been created to address this problem, but many fail to sufficiently mitigate counterparty and security risks.  \n\nCDCBTC aims to enable token holders to unlock BTC’s DeFi capabilities across multiple chains: on-chain trading, collateralised borrowing, yield farming, restaking, and more. This will be done by offering a seamless and secure way to wrap and unwrap native BTC through the Crypto.com platform to multiple supported chains while addressing security issues by having the underlying BTC held in  Crypto.com’s  SOC 2 Type II compliant custodial solution. CDCBTC will be initially made available on Cronos Chain.   \n\n\nWrap and Unwrap of CDCBTC\n\nCDCBTC represents the underlying native BTC-backed 1:1 in Crypto.com’s custody. Mint/burn thresholds are set to ensure the underlying BTC backing CDCBTC is always larger than or equ",
+    "gt_score": 42.250847457627124,
+    "holder_count": 970,
+    "top10_pct": null
    },
    "security": {
-    "source": "goplus-sol",
+    "source": "goplus-evm",
     "ok": true,
+    "honeypot": false,
+    "open_source": true,
+    "proxy": true,
     "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "pausable": false,
+    "cannot_sell_all": false,
+    "blacklist": false,
+    "buy_tax": 0.0,
+    "sell_tax": 0.0,
+    "owner": "0x4cb9d968b0ecdf7d7cdd8e7a8f9c39dd0f951f76",
+    "creator_pct": 0.0,
+    "lp_locked_pct": 0,
+    "holder_count": null
    }
   },
   {
-   "score": 64,
+   "score": 62,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "6HBuRfphjWJnE4wFcAs8MJBPoLuh68Tbt3B1F7b1rjsD",
-    "name": "gBTC / SOL",
-    "token": "EjFVRAg1NzRnLmKyZkKFvqPRs3DZzdvEXerSrXMHoDsc",
-    "dex": "meteora-damm-v2",
-    "created_at": "2026-12-04T17:59:22Z",
-    "liquidity_usd": 27731.4608,
-    "fdv_usd": 15299.77693,
+    "pool": "9iPbTFTHNpLbP8Xej23goRqWAjPEPrrTNnUGZSBUrmLR",
+    "name": "P=NIS / SOL",
+    "token": "3ddxAnMTK5wp2LLMSA6cUj5w3MDE4trHJ1WTXq5cwh4K",
+    "dex": "pumpswap",
+    "created_at": "2026-12-05T00:59:58Z",
+    "liquidity_usd": 90304.4758,
+    "fdv_usd": 60354.60529,
     "mcap_usd": null,
-    "vol_24h": 25408.4881479629,
-    "buys_24h": 147,
-    "sells_24h": 76,
-    "buyers_24h": 117,
-    "price_chg_24h": 19.062
+    "vol_24h": 170514.560018425,
+    "buys_24h": 258,
+    "sells_24h": 134,
+    "buyers_24h": 120,
+    "price_chg_24h": 13.131
    },
    "info": {
-    "symbol": "gBTC",
-    "websites": [
-     "https://gbtc.fun"
-    ],
-    "twitter": "cooldevisback/status/2128910505213301225",
+    "symbol": "P=NIS",
+    "websites": [],
+    "twitter": "beffjezos/status/2129010843090358287",
     "telegram": null,
     "discord": null,
-    "description": "",
-    "gt_score": 31.73294805194805,
+    "description": "Deployed using https://j7tracker.io",
+    "gt_score": 50.78502597402596,
     "holder_count": null,
     "top10_pct": null
    },
@@ -246,111 +207,191 @@
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0x5f9479cb9d9ae2f37ca5dca94951c46a223252cd",
-   "inflow_usd": 40000000,
-   "block_7d": 26508247,
+   "address": "0x3b9e060a2b05588126fda01b95e9485687fc91d7",
+   "inflow_usd": 59522053,
+   "block_7d": 26510249,
    "name": "",
    "symbol": "",
-   "code_bytes": 170,
+   "code_bytes": 11784,
    "decimals": 0,
    "total_supply": 0.0,
-   "proxy_impl": "0x893f3f74121275a375f9b0983905f390e17e7ff7",
-   "code_hash": "5d765e0eb611b667",
+   "code_hash": "572ec3035af5261d",
    "features": [
-    "erc20",
-    "vault_4626",
-    "pausable"
+    "vault_4626"
    ],
    "kind": "vault"
   },
   {
-   "chain": "bsc",
-   "address": "0x195a574c7591379d3d4cb4eb3c35f967f8fee255",
-   "inflow_usd": 333058,
-   "block_7d": 136080991,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 23596,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "eab8ab441b2aea4a",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x3911647e0f427114475a049bcbc85f0ce8bfe6f4",
-   "inflow_usd": 255429,
-   "block_7d": 136080991,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 24105,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "fb43a498b6f55d3c",
-   "features": [],
-   "kind": "other"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x8fe29293d5428b30f83858c1a7cd0c2050fa6063",
-   "inflow_usd": 251404,
-   "block_7d": 136080991,
-   "name": "aUSDT-USDC",
-   "symbol": "aUSDT-USDC",
-   "code_bytes": 24563,
+   "chain": "eth",
+   "address": "0xa2eaad0d586cf9fd73bb2c09cf6a7e3e187d68cd",
+   "inflow_usd": 38770837,
+   "block_7d": 26510249,
+   "name": "Wintermute USDC Select",
+   "symbol": "armUSDCs",
+   "code_bytes": 21808,
    "decimals": 18,
-   "total_supply": 129790.47673408876,
-   "code_hash": "8f8e4ea3f17f8c61",
+   "total_supply": 22027537.92491227,
+   "code_hash": "80c0341311dfa607",
    "features": [
     "erc20",
-    "staking",
-    "owner",
-    "pausable"
+    "vault_4626",
+    "owner"
    ],
-   "kind": "staking"
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0xaf85af286637a033be7d59ed8cc566afa3309b02",
+   "inflow_usd": 20401905,
+   "block_7d": 26510249,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 13287,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "7e0206aceedc4f3a",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "eth",
+   "address": "0x2f58c31578c6d8cd481d2e49a8e511d42ee54992",
+   "inflow_usd": 20039165,
+   "block_7d": 26510249,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 21318,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "956668376a305134",
+   "features": [
+    "erc20",
+    "vault_4626",
+    "dex_pair",
+    "owner"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0x54579aec48060bfb66646fa5182b0c69bc83f38d",
+   "inflow_usd": 16545780,
+   "block_7d": 26510249,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 16445,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "0f27236e4818f98f",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "base",
+   "address": "0x7d2eb57be10bd509dd251f1f3839afde8d811268",
+   "inflow_usd": 5157111,
+   "block_7d": 63189716,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 22496,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "bea2613a54b9263a",
+   "features": [
+    "owner"
+   ],
+   "kind": "other"
+  },
+  {
+   "chain": "base",
+   "address": "0xa49ef0336dcac09037a7c15bfa71a4759ac20de6",
+   "inflow_usd": 4234563,
+   "block_7d": 63189716,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 22545,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "c614191d53bc9030",
+   "features": [],
+   "kind": "other"
   }
  ],
  "new_testnet": [],
  "new_mints": [
   {
    "chain": "sonic",
-   "address": "0x039e2fb66102314ce7b64ce5ce3e5183bc94ad38",
-   "mints": 152,
+   "address": "0x29219dd400f2bf60e5a23d13be72b486d4038894",
+   "mints": 58,
    "recipients": 21,
    "std": "erc20",
-   "block_7d": 82905841,
-   "name": "Wrapped Sonic",
-   "symbol": "wS",
-   "code_bytes": 2636,
+   "block_7d": 82833514,
+   "name": "USDC",
+   "symbol": "USDC",
+   "code_bytes": 1798,
+   "decimals": 6,
+   "total_supply": 89694229.078339,
+   "code_hash": "05d72064abbf7f4e",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "sonic",
+   "address": "0xd82fe82244ad01aad671576202f9b46b76fadfe2",
+   "mints": 115,
+   "recipients": 20,
+   "std": "erc721",
+   "block_7d": 82833514,
+   "name": "Algebra Positions NFT-V2",
+   "symbol": "ALGB-POS",
+   "code_bytes": 23913,
+   "decimals": 0,
+   "total_supply": 7112.0,
+   "code_hash": "870ed705a3b8576a",
+   "features": [
+    "erc20",
+    "erc721"
+   ],
+   "kind": "nft"
+  },
+  {
+   "chain": "ink",
+   "address": "0x2b35ef056728baffac103e3b81cb029788006ef9",
+   "mints": 47,
+   "recipients": 24,
+   "std": "erc20",
+   "block_7d": 62330113,
+   "name": "Aave InkWhitelabel WETH",
+   "symbol": "aInkWlWETH",
+   "code_bytes": 1863,
    "decimals": 18,
-   "total_supply": 139606827.81648308,
-   "code_hash": "5cab81e5eda3869d",
+   "total_supply": 4232.484541105382,
+   "proxy_impl": "0xb322b2b3cddeba3c726a8d0306a86697de3eccff",
+   "code_hash": "2e7a688083baf3a3",
    "features": [
     "erc20"
    ],
    "kind": "token"
-  },
-  {
-   "chain": "ink",
-   "address": "0x7086ce7e13f50976af0191f17dec33fbf8e549ac",
-   "mints": 550,
-   "recipients": 55,
-   "std": "erc721",
-   "block_7d": 62304979,
-   "name": "JDM LEGENDS",
-   "symbol": "JDM",
-   "code_bytes": 19658,
-   "decimals": 0,
-   "total_supply": 550.0,
-   "code_hash": "5ddb461bc4e19975",
-   "features": [
-    "erc20",
-    "erc721",
-    "owner"
-   ],
-   "kind": "nft"
   }
  ],
- "new_protocols": []
+ "new_protocols": [
+  {
+   "id": "skylink",
+   "name": "SkyLink",
+   "url": "https://app.sky.money/",
+   "twitter": "SkyEcosystem",
+   "category": "Cross Chain Bridge",
+   "chains": [],
+   "tvl": null,
+   "audits": "2",
+   "audit_links": [
+    "https://github.com/sky-ecosystem/op-token-bridge/tree/master/audit",
+    "https://github.com/sky-ecosystem/arbitrum-token-bridge/tree/master/audit"
+   ],
+   "token_address": null,
+   "gecko_id": null,
+   "description": "SkyLink is Sky's native bridge system for moving USDS and sUSDS between Ethereum and supported L2s and other chains.",
+   "listed_at": 1796412913
+  }
+ ]
 }
