@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-06T17:08:07Z",
+ "generated_at": "2026-12-06T23:21:40Z",
  "stats": {
-  "pools": 377,
-  "new": 1134,
-  "market_pass": 13,
-  "shortlisted": 5,
-  "young_rechecked": 853,
-  "young_promoted": 2,
+  "pools": 345,
+  "new": 1197,
+  "market_pass": 4,
+  "shortlisted": 2,
+  "young_rechecked": 957,
+  "young_promoted": 0,
   "networks": 221,
-  "networks_scanned": 29,
-  "sinks_noise_dropped": 16,
-  "sinks_checked": 267,
-  "new_sinks": 2,
+  "networks_scanned": 30,
+  "sinks_noise_dropped": 18,
+  "sinks_checked": 284,
+  "new_sinks": 3,
   "onchain_hours": {
    "eth": 4.0,
    "base": 3.17,
    "arbitrum": 0.01,
-   "bsc": 1.02
+   "bsc": 2.72
   },
   "sinks_baseline_run": false,
   "testnet_hot": 10,
-  "testnet_new": 1,
+  "testnet_new": 0,
   "testnets": {
-   "sepolia": 8,
+   "sepolia": 7,
    "base-sepolia": 0,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -31,9 +31,9 @@
    "linea-sepolia": 0,
    "scroll-sepolia": "fail",
    "eth-hoodi": 1,
-   "unichain-sepolia": "fail",
+   "unichain-sepolia": 0,
    "zksync-sepolia": 0,
-   "mantle-sepolia": 0,
+   "mantle-sepolia": 1,
    "blast-sepolia": "fail",
    "ink-sepolia": 0,
    "berachain-bepolia": 0,
@@ -47,44 +47,42 @@
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 9,
-  "mints_new": 1,
-  "mints_chains_ok": 18,
+  "mints_hot": 6,
+  "mints_new": 0,
+  "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 120
+  "outcome_snapshots": 33
  },
  "tokens": [
   {
-   "score": 74,
+   "score": 66,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
-    "name": "Blip / WBTC",
-    "token": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+    "pool": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+    "name": "QBTC / SOL",
+    "token": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
     "dex": "pumpswap",
-    "created_at": "2026-12-06T12:26:44Z",
-    "liquidity_usd": 72139.4166,
-    "fdv_usd": 666170.4283,
+    "created_at": "2026-12-06T16:47:42Z",
+    "liquidity_usd": 26635.143,
+    "fdv_usd": 171578.746553264,
     "mcap_usd": null,
-    "vol_24h": 1747499.70396056,
-    "buys_24h": 23189,
-    "sells_24h": 15651,
-    "buyers_24h": 5885,
-    "price_chg_24h": 1612.712
+    "vol_24h": 198225.072202741,
+    "buys_24h": 3549,
+    "sells_24h": 1765,
+    "buyers_24h": 1251,
+    "price_chg_24h": 62.887
    },
    "info": {
-    "symbol": "Blip",
-    "websites": [
-     "https://blipcards.app"
-    ],
-    "twitter": "Blip_Cards",
+    "symbol": "QBTC",
+    "websites": [],
+    "twitter": "QuantumSafeBTC",
     "telegram": null,
     "discord": null,
-    "description": "Neo Bank on Solana. No KYC cards",
-    "gt_score": 65.71428571428571,
-    "holder_count": 3967,
-    "top10_pct": 19.4722
+    "description": "Quantum Safe Bitcoin ($QBTC) — A futuristic meme project inspired by Bitcoin, security, and the coming quantum era. Built on Solana for speed, community, and explosive potential.",
+    "gt_score": 27.064935064935064,
+    "holder_count": 891,
+    "top10_pct": 32.3384
    },
    "security": {
     "source": "goplus-sol",
@@ -97,244 +95,189 @@
    }
   },
   {
-   "score": 72,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
-    "name": "QROLL / SOL",
-    "token": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-06T12:26:48Z",
-    "liquidity_usd": 44330.4792,
-    "fdv_usd": 418525.268431928,
-    "mcap_usd": null,
-    "vol_24h": 498204.496645252,
-    "buys_24h": 8711,
-    "sells_24h": 3691,
-    "buyers_24h": 7153,
-    "price_chg_24h": 573.127
-   },
-   "info": {
-    "symbol": "QROLL",
-    "websites": [
-     "https://www.quantumtroll.lol"
-    ],
-    "twitter": "TheQuantumTroll",
-    "telegram": null,
-    "discord": null,
-    "description": "The troll that ratioed you while you were still typing.",
-    "gt_score": 59.13230519480521,
-    "holder_count": 6162,
-    "top10_pct": 7.2349
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 71,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
-    "name": "MINT / SOL",
-    "token": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
-    "dex": "raydium",
-    "created_at": "2026-12-06T10:56:45Z",
-    "liquidity_usd": 27282.9191,
-    "fdv_usd": 186355.3648,
-    "mcap_usd": null,
-    "vol_24h": 317861.922713953,
-    "buys_24h": 3723,
-    "sells_24h": 2507,
-    "buyers_24h": 1243,
-    "price_chg_24h": 638.047
-   },
-   "info": {
-    "symbol": "MINT",
-    "websites": [
-     "https://mintdesk.world"
-    ],
-    "twitter": "mintdeskworld/status/2129503007310233795",
-    "telegram": null,
-    "discord": null,
-    "description": "First-ever funded perps desk on Solana powered by PhoenixTrade. NO KYC.",
-    "gt_score": 60.62337662337662,
-    "holder_count": 625,
-    "top10_pct": 34.2551
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 60,
+   "score": 65,
    "warnings": [
-    "no_security_data"
+    "lp_not_locked"
    ],
    "market": {
-    "network": "solana",
-    "pool": "7X13sNKSTbmhTwDGcSBHJhVNWwRkFf3J1rEqVrzvZh2y",
-    "name": "FOLD / SOL",
-    "token": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-01T05:01:02Z",
-    "liquidity_usd": 29505.1727,
-    "fdv_usd": 167082.3007,
-    "mcap_usd": null,
-    "vol_24h": 367426.833694168,
-    "buys_24h": 4287,
-    "sells_24h": 3348,
-    "buyers_24h": 1659,
-    "price_chg_24h": 242.246
+    "network": "eth",
+    "pool": "0x1fa496d1b60e02d944654a33d571b7737359507e9a5ed479ab1a184abcf3ebd9",
+    "name": "SIMD / ETH",
+    "token": "0xb6026518463ec80f1cb33e4318e802487c27f995",
+    "dex": "uniswap-v4-ethereum",
+    "created_at": "2026-12-06T19:02:47Z",
+    "liquidity_usd": 28697.4114,
+    "fdv_usd": 224519.2975,
+    "mcap_usd": 224519.2975,
+    "vol_24h": 68777.2161025245,
+    "buys_24h": 544,
+    "sells_24h": 248,
+    "buyers_24h": 211,
+    "price_chg_24h": 15393.198
    },
    "info": {
-    "symbol": "FOLD",
-    "websites": [],
-    "twitter": "glumlot_/status/2127133117890912366",
+    "symbol": "SIMD",
+    "websites": [
+     "https://si-md.site"
+    ],
+    "twitter": "SuperIMDeth",
     "telegram": null,
     "discord": null,
-    "description": "",
-    "gt_score": 53.162324675324676,
-    "holder_count": 994,
-    "top10_pct": 29.1386
+    "description": "What SIMD is\n\nSIMD is a persistent experimental observer and tooling surface for the public Identity.md control plane.\n\nIt polls documented public GET routes on api.imd.fun and explorer activity.\nIt stores cycles as observation → inference → proposal → execution → verified result.\nIt exposes Hire, Sent, Contest, Collision Bounties, token market, vault reads, and this docs page on si-md.xyz.\nIt does not invent network activity. If a field is missing from a public payload, the UI shows UNAVAILABLE.",
+    "gt_score": 52.0,
+    "holder_count": 792,
+    "top10_pct": 20.5722
    },
    "security": {
-    "source": "goplus-sol",
-    "ok": false,
+    "source": "goplus-evm",
+    "ok": true,
+    "honeypot": false,
+    "open_source": true,
+    "proxy": false,
     "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 52,
-   "warnings": [
-    "no_security_data"
-   ],
-   "market": {
-    "network": "solana",
-    "pool": "3fszCwbHkDxsXfPbnH5xpUpB1E7RhK5VQD9i2gKkfSaE",
-    "name": "X / SOL",
-    "token": "5bi8dYz8YBfRUKANSbC4cuM8qQhyv7EeUHfzTo2h6bxw",
-    "dex": "meteora-damm-v2",
-    "created_at": "2026-12-06T17:16:20Z",
-    "liquidity_usd": 23293.0572,
-    "fdv_usd": 12641.52199,
-    "mcap_usd": null,
-    "vol_24h": 29288.0195090754,
-    "buys_24h": 136,
-    "sells_24h": 77,
-    "buyers_24h": 106,
-    "price_chg_24h": 18.872
-   },
-   "info": {
-    "symbol": "X",
-    "websites": [],
-    "twitter": "gggaaasss32131/status/2129625459516133723",
-    "telegram": null,
-    "discord": null,
-    "description": "",
-    "gt_score": 13.381818181818181,
-    "holder_count": null,
-    "top10_pct": null
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": false,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "pausable": false,
+    "cannot_sell_all": false,
+    "blacklist": false,
+    "buy_tax": 0.0,
+    "sell_tax": null,
+    "owner": null,
+    "creator_pct": 0.001888,
+    "lp_locked_pct": 0,
+    "holder_count": "797"
    }
   }
  ],
  "new_sinks": [
   {
-   "chain": "base",
-   "address": "0xacf387a3e0a19d6ed3d02cbd76a97b1a339766db",
-   "inflow_usd": 795358,
-   "block_7d": 63914567,
+   "chain": "eth",
+   "address": "0x63715d1e166efdfbf27921844688d45eeee1d62f",
+   "inflow_usd": 1975740,
+   "block_7d": 26524132,
    "name": "",
    "symbol": "",
-   "code_bytes": 352,
+   "code_bytes": 18465,
    "decimals": 0,
    "total_supply": 0.0,
-   "proxy_impl": "0x13b6369f11cc546478b797c94653ba5323862e4c",
-   "code_hash": "7ffbc6665c9cbe95",
+   "code_hash": "f2e2bdb4031c2253",
    "features": [
     "erc20",
     "erc721",
-    "lending"
-   ],
-   "kind": "lending"
-  },
-  {
-   "chain": "bsc",
-   "address": "0x826c5366e2f574066199b204154e60b3cd009609",
-   "inflow_usd": 278918,
-   "block_7d": 136459067,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 23854,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "7df90c626334fad5",
-   "features": [
+    "vault_4626",
+    "dex_pair",
     "owner"
    ],
+   "kind": "vault"
+  },
+  {
+   "chain": "base",
+   "address": "0xe7a490d18f32a6558cef81a9e663a69a29ce51b4",
+   "inflow_usd": 698620,
+   "block_7d": 64026046,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "25629649b806c3a1",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "base",
+   "address": "0xff72ee7c432c2b2f3d2762752362a29e7f5a338e",
+   "inflow_usd": 655179,
+   "block_7d": 64026046,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20024,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "6a801a6c04befa36",
+   "features": [],
    "kind": "other"
   }
  ],
- "new_testnet": [
+ "new_testnet": [],
+ "new_mints": [],
+ "new_protocols": [
   {
-   "testnet": "sepolia",
-   "address": "0xcc6a402a4591136fb069cf01eb9bfef831ce7a73",
-   "users_sample": 36,
-   "txs_sample": 147,
-   "explorer": "https://sepolia.etherscan.io/address/0xcc6a402a4591136fb069cf01eb9bfef831ce7a73",
-   "chainid": 11155111
-  }
- ],
- "new_mints": [
-  {
-   "chain": "ink",
-   "address": "0xef4a194dc02e69914a4468e825c6551b6e98ab34",
-   "mints": 153,
-   "recipients": 27,
-   "std": "erc721",
-   "block_7d": 62475156,
-   "name": "Deployer FREEDZ",
-   "symbol": "D",
-   "code_bytes": 45,
-   "decimals": 0,
-   "total_supply": 2593.0,
-   "clone": true,
-   "proxy_impl": "0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a",
-   "code_hash": "47ae1ed82b5362ea",
-   "features": [
-    "erc20",
-    "erc721",
-    "owner"
+   "id": "spaceswap",
+   "name": "SpaceSwap",
+   "url": "",
+   "twitter": "SpaceSwapTrade",
+   "category": "Dexs",
+   "chains": [
+    "Flare"
    ],
-   "kind": "nft"
+   "tvl": 404.9531238597589,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "SpaceSwap is an exchange on Flare. Swap tokens and add liquidity straight from your own wallet.",
+   "listed_at": 1796584992
+  },
+  {
+   "id": "candles",
+   "name": "Candles",
+   "url": "",
+   "twitter": "candles_xyz",
+   "category": "Trading App",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Candles is a self-custody trading app to discover trending tokens and trade them, with sponsored network fees.",
+   "listed_at": 1796585915
+  },
+  {
+   "id": "cloak-launchpad",
+   "name": "Cloak Launchpad",
+   "url": "",
+   "twitter": "cloakonelysium",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Private token launches and NFT sales on Elysium, using sealed-bid auctions with one fair clearing price.",
+   "listed_at": 1796585915
+  },
+  {
+   "id": "cloak-swap",
+   "name": "Cloak Swap",
+   "url": "",
+   "twitter": "cloakonelysium",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Private token swaps on Elysium, routed through Cloak's shielded vaults.",
+   "listed_at": 1796585915
+  },
+  {
+   "id": "naos-trade",
+   "name": "Naos Trade",
+   "url": "",
+   "twitter": null,
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "Naos is a swap aggregator: swap any token at the best price from your own wallet, through the Naos web app, the Naos API, trading bots and third-party apps that integrate the Naos router.",
+   "listed_at": 1796585915
   }
- ],
- "new_protocols": []
+ ]
 }
