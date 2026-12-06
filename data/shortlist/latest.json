@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-06T00:03:02Z",
+ "generated_at": "2026-12-06T07:30:20Z",
  "stats": {
-  "pools": 357,
-  "new": 1000,
-  "market_pass": 6,
-  "shortlisted": 2,
-  "young_rechecked": 746,
-  "young_promoted": 1,
+  "pools": 306,
+  "new": 1112,
+  "market_pass": 10,
+  "shortlisted": 5,
+  "young_rechecked": 905,
+  "young_promoted": 0,
   "networks": 221,
-  "networks_scanned": 31,
-  "sinks_noise_dropped": 13,
-  "sinks_checked": 262,
-  "new_sinks": 1,
+  "networks_scanned": 30,
+  "sinks_noise_dropped": 12,
+  "sinks_checked": 255,
+  "new_sinks": 3,
   "onchain_hours": {
    "eth": 4.0,
-   "base": 3.67,
+   "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 1.44
+   "bsc": 1.47
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 11,
+  "testnet_hot": 15,
   "testnet_new": 0,
   "testnets": {
-   "sepolia": 8,
+   "sepolia": 10,
    "base-sepolia": 1,
    "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
@@ -39,52 +39,52 @@
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 0,
-   "polygon-amoy": 0,
+   "megaeth-testnet": 1,
+   "polygon-amoy": 1,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 10,
+  "mints_hot": 11,
   "mints_new": 1,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 25
+  "outcome_snapshots": 41
  },
  "tokens": [
   {
-   "score": 71,
+   "score": 79,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
-    "name": "Blep / SOL",
-    "token": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+    "pool": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+    "name": "MEMESTONK / SOL",
+    "token": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
     "dex": "pumpswap",
-    "created_at": "2026-12-05T16:51:03Z",
-    "liquidity_usd": 20789.0134,
-    "fdv_usd": 92024.64483,
+    "created_at": "2026-12-05T21:00:00Z",
+    "liquidity_usd": 123116.1014,
+    "fdv_usd": 3056048.02624449,
     "mcap_usd": null,
-    "vol_24h": 1476099.2859283,
-    "buys_24h": 28446,
-    "sells_24h": 31258,
-    "buyers_24h": 5950,
-    "price_chg_24h": 338.63
+    "vol_24h": 2135926.02995146,
+    "buys_24h": 94059,
+    "sells_24h": 33263,
+    "buyers_24h": 13025,
+    "price_chg_24h": 1261.12
    },
    "info": {
-    "symbol": "Blep",
+    "symbol": "MEMESTONK",
     "websites": [
-     "https://www.instagram.com/p/DgigXjdPr-Q/?hl=en"
+     "https://memestonk.fit"
     ],
-    "twitter": "lebombjam/status/2129255224317493715",
-    "telegram": null,
+    "twitter": "MemestonkCoin",
+    "telegram": "MemestonkCoin",
     "discord": null,
-    "description": "Deployed using https://j7tracker.io",
-    "gt_score": 59.15766233766233,
-    "holder_count": 1477,
-    "top10_pct": 29.9599
+    "description": "MEMESTONK brings rocket-fueled memes, diamond hands, and unstoppable Solana energy straight to the moon!",
+    "gt_score": 74.67837662337664,
+    "holder_count": 10389,
+    "top10_pct": 28.3459
    },
    "security": {
     "source": "goplus-sol",
@@ -97,34 +97,36 @@
    }
   },
   {
-   "score": 66,
+   "score": 76,
    "warnings": [],
    "market": {
     "network": "solana",
-    "pool": "4Ugzb7UyduytWHgRxVzFELRzEbGMjnTsVwS3xEqACVqa",
-    "name": "EET / SOL",
-    "token": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
+    "pool": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+    "name": "qrBTC / SOL",
+    "token": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
     "dex": "pumpswap",
-    "created_at": "2026-12-05T21:35:05Z",
-    "liquidity_usd": 20208.8647,
-    "fdv_usd": 91301.1332836392,
+    "created_at": "2026-12-06T03:11:13Z",
+    "liquidity_usd": 54562.7226,
+    "fdv_usd": 682213.150634104,
     "mcap_usd": null,
-    "vol_24h": 1312995.06832231,
-    "buys_24h": 26081,
-    "sells_24h": 18725,
-    "buyers_24h": 5286,
-    "price_chg_24h": 288.834
+    "vol_24h": 1100426.76382796,
+    "buys_24h": 65735,
+    "sells_24h": 34419,
+    "buyers_24h": 12482,
+    "price_chg_24h": 616.163
    },
    "info": {
-    "symbol": "EET",
-    "websites": [],
-    "twitter": "Chilldev69/status/2129323805998780816",
-    "telegram": null,
+    "symbol": "qrBTC",
+    "websites": [
+     "https://qrbtc.online"
+    ],
+    "twitter": "qrBTCX",
+    "telegram": "qrBTC_channel",
     "discord": null,
-    "description": "Just an EET",
-    "gt_score": 68.05194805194805,
-    "holder_count": 1939,
-    "top10_pct": 28.8323
+    "description": "Bitcoin, hardened for Q-Day: lattice shield on, Shor beams bounced. Mint your post-quantum ID",
+    "gt_score": 37.66233766233766,
+    "holder_count": 7683,
+    "top10_pct": 24.7789
    },
    "security": {
     "source": "goplus-sol",
@@ -134,148 +136,220 @@
     "closable": false,
     "balance_mutable": false,
     "non_transferable": false
+   }
+  },
+  {
+   "score": 71,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "GmQMjy9xxGJ5YbpFdppA7v5jdPcd5WHdSB6X8FjnNV2b",
+    "name": "Pinu / SOL",
+    "token": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-06T05:04:20Z",
+    "liquidity_usd": 25826.7246,
+    "fdv_usd": 145680.923911086,
+    "mcap_usd": null,
+    "vol_24h": 1223771.31615626,
+    "buys_24h": 23446,
+    "sells_24h": 17818,
+    "buyers_24h": 4499,
+    "price_chg_24h": 492.477
+   },
+   "info": {
+    "symbol": "Pinu",
+    "websites": [],
+    "twitter": "orenjiweb3/status/2129440452441174154",
+    "telegram": null,
+    "discord": null,
+    "description": "Matt Furie, the creator of Pepe, just changed his PFP to a Pepe + Inu combination called PINU.\n\nPEPE was born in a market just like this. Now, we have PINU.\n\nIt’s time to bring back meme culture.\n\nLet memes be memes.",
+    "gt_score": 56.898311688311686,
+    "holder_count": 1867,
+    "top10_pct": 27.4737
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 65,
+   "warnings": [
+    "no_security_data"
+   ],
+   "market": {
+    "network": "solana",
+    "pool": "GYkK5N1CSHVk6QJ5eRVL1D21ScLhXZZdYikPt4iSF56m",
+    "name": "QUANTONK / SOL",
+    "token": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-05T15:22:10Z",
+    "liquidity_usd": 24927.623,
+    "fdv_usd": 143962.049090283,
+    "mcap_usd": null,
+    "vol_24h": 747016.96438133,
+    "buys_24h": 13348,
+    "sells_24h": 5332,
+    "buyers_24h": 9548,
+    "price_chg_24h": 113.145
+   },
+   "info": {
+    "symbol": "QUANTONK",
+    "websites": [
+     "https://www.quantumstonk.lol"
+    ],
+    "twitter": "QuantumStonkSol",
+    "telegram": null,
+    "discord": null,
+    "description": "The stonk that turns green before the math is done.",
+    "gt_score": 65.07701298701299,
+    "holder_count": 9226,
+    "top10_pct": 10.9277
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": false,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 62,
+   "warnings": [],
+   "market": {
+    "network": "eth",
+    "pool": "0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
+    "name": "Blep / ETH",
+    "token": "0xcc14f3774769bc9c87e82fe8513c4a671ccc9468",
+    "dex": "uniswap-v4-ethereum",
+    "created_at": "2026-12-06T02:38:23Z",
+    "liquidity_usd": 22593.4815,
+    "fdv_usd": 94977.406410599,
+    "mcap_usd": null,
+    "vol_24h": 174055.866495122,
+    "buys_24h": 413,
+    "sells_24h": 165,
+    "buyers_24h": 270,
+    "price_chg_24h": 3958.236
+   },
+   "info": {
+    "symbol": "Blep",
+    "websites": [
+     "https://bleponeth.site"
+    ],
+    "twitter": null,
+    "telegram": null,
+    "discord": null,
+    "description": "",
+    "gt_score": 55.047619047619044,
+    "holder_count": 188,
+    "top10_pct": 24.604
+   },
+   "security": {
+    "source": "goplus-evm",
+    "ok": true,
+    "honeypot": false,
+    "open_source": true,
+    "proxy": false,
+    "mintable": false,
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "pausable": false,
+    "cannot_sell_all": false,
+    "blacklist": false,
+    "buy_tax": 0.0,
+    "sell_tax": 0.0,
+    "owner": null,
+    "creator_pct": 0.0,
+    "lp_locked_pct": 1.0,
+    "holder_count": "188"
    }
   }
  ],
  "new_sinks": [
   {
    "chain": "eth",
-   "address": "0x6c2addf49cea74fe8b8a59ab24423131f7a64fee",
-   "inflow_usd": 3127152,
-   "block_7d": 26517232,
+   "address": "0x4a6c312ec70e8747a587ee860a0353cd42be0ae0",
+   "inflow_usd": 1617044,
+   "block_7d": 26519476,
    "name": "",
    "symbol": "",
-   "code_bytes": 23251,
+   "code_bytes": 17575,
    "decimals": 0,
    "total_supply": 0.0,
-   "code_hash": "36e952752039e855",
+   "code_hash": "6c140a848e00a66e",
+   "features": [],
+   "kind": "other"
+  },
+  {
+   "chain": "bsc",
+   "address": "0xaa4b23ca110c0f899ef7acd5e8628bf47661d0f5",
+   "inflow_usd": 369345,
+   "block_7d": 136382198,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 20505,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "4f7e74fa3bcf70cd",
    "features": [
+    "erc20",
+    "public_mint",
+    "lending",
     "owner"
    ],
-   "kind": "other"
+   "kind": "lending"
+  },
+  {
+   "chain": "bsc",
+   "address": "0x2a09e6dcf31767554f83316af922432f4f3eab2d",
+   "inflow_usd": 317734,
+   "block_7d": 136382198,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 21732,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "1d1a521fb0ab6f13",
+   "features": [
+    "erc20",
+    "lending",
+    "dex_pair",
+    "owner"
+   ],
+   "kind": "lending"
   }
  ],
  "new_testnet": [],
  "new_mints": [
   {
-   "chain": "ink",
-   "address": "0x6426f507af001d0a6fc266cd3129bfe9cbb91b01",
-   "mints": 634,
-   "recipients": 22,
-   "std": "erc721",
-   "block_7d": 62413578,
-   "name": "Gold Free",
-   "symbol": "Alxsandr",
-   "code_bytes": 45,
-   "decimals": 0,
-   "total_supply": 849.0,
-   "clone": true,
-   "proxy_impl": "0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a",
-   "code_hash": "47ae1ed82b5362ea",
+   "chain": "unichain-sepolia",
+   "address": "0x681bd7583b6612fff1539781e8d5d7db565994b3",
+   "mints": 84,
+   "recipients": 24,
+   "std": "erc20",
+   "block_7d": 69086607,
+   "name": "Wrapped Ether",
+   "symbol": "WETH",
+   "code_bytes": 1702,
+   "decimals": 18,
+   "total_supply": 13885.0,
+   "code_hash": "e7df7be70a14d7ce",
    "features": [
     "erc20",
-    "erc721",
-    "owner"
+    "public_mint"
    ],
-   "kind": "nft"
+   "kind": "token_public_mint"
   }
  ],
- "new_protocols": [
-  {
-   "id": "lean-amm",
-   "name": "Lean AMM",
-   "url": "",
-   "twitter": "leanclient",
-   "category": "Dexs",
-   "chains": [
-    "Solana"
-   ],
-   "tvl": 15603.023593937227,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": "solana:B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
-   "gecko_id": null,
-   "description": "A constant-product AMM on Solana written in Lean 4, with kernel-checked proofs of its arithmetic, a verified build, no admin keys and a 0% platform fee: liquidity providers keep the whole swap fee.",
-   "listed_at": 1796494887
-  },
-  {
-   "id": "opportunity",
-   "name": "Opportunity",
-   "url": "",
-   "twitter": "OpportunityDeFi",
-   "category": "Yield",
-   "chains": [
-    "Arbitrum"
-   ],
-   "tvl": 3341.613757432282,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Opportunity offers a USDG yield vault on Arbitrum. Deposits route through a Morpho Vault V2 fee wrapper to Steakhouse USDG Pro for lending yield. The current phase is lending only.",
-   "listed_at": 1796486249
-  },
-  {
-   "id": "ordenfi",
-   "name": "Ordenfi",
-   "url": "",
-   "twitter": "ordenfi",
-   "category": "AI Agents",
-   "chains": [
-    "Arc"
-   ],
-   "tvl": 1.04984104388625,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "OrdenFi is building a platform to make stablecoin operations easier to manage.\n\nBuilt on Arc, we bring payments, wallet infrastructure, and cross-chain USDC transfers into one place, with AI-assisted tools to simplify everyday financial workflows.\n\nOur focus is simple: making stablecoin payments and operations more practical for people and businesses.\n\n🌐 https://ordenfi.xyz",
-   "listed_at": 1796486248
-  },
-  {
-   "id": "yosuku",
-   "name": "Yosuku",
-   "url": "",
-   "twitter": "yosuku0",
-   "category": "Interface",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Yosuku is a front end and bot for DeepBook Predict on Sui. You call whether Bitcoin ends a 1 or 5 minute round higher or lower, follow other callers, and can let a bot bet for you inside a weekly limit you set. Funds stay in your own wallet.",
-   "listed_at": 1796497656
-  },
-  {
-   "id": "haystack-router",
-   "name": "Haystack Router",
-   "url": "https://hay.app/",
-   "twitter": "haydotapp",
-   "category": "DEX Aggregator",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "The Haystack Router is Haystack's DEX aggregator on Algorand, the successor of the Deflex order router. It splits and routes swaps across Algorand DEXs, and serves Haystack as well as other apps and wallets that integrate it.",
-   "listed_at": 1796498612
-  },
-  {
-   "id": "polyfollow",
-   "name": "Polyfollow",
-   "url": "https://www.polyfollow.com",
-   "twitter": "polyfollowcom",
-   "category": "Interface",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Polyfollow copies the Polymarket traders a user chooses into the user's own trading wallet, with per-copy sizing, budget, odds and stop-loss rules. It also has trader profiles, leaderboards and a whale tracker.",
-   "listed_at": 1796499298
-  }
- ]
+ "new_protocols": []
 }
