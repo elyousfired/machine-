@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-08T07:42:08Z",
+ "generated_at": "2026-12-08T20:25:40Z",
  "stats": {
-  "pools": 339,
-  "new": 881,
-  "market_pass": 13,
-  "shortlisted": 3,
-  "young_rechecked": 656,
-  "young_promoted": 1,
+  "pools": 338,
+  "new": 835,
+  "market_pass": 10,
+  "shortlisted": 4,
+  "young_rechecked": 614,
+  "young_promoted": 5,
   "networks": 222,
-  "networks_scanned": 32,
-  "sinks_noise_dropped": 11,
-  "sinks_checked": 259,
-  "new_sinks": 1,
+  "networks_scanned": 30,
+  "sinks_noise_dropped": 10,
+  "sinks_checked": 232,
+  "new_sinks": 0,
   "onchain_hours": {
    "eth": 4.0,
-   "base": 4.0,
+   "base": 3.89,
    "arbitrum": 0.01,
-   "bsc": 2.02
+   "bsc": 1.72
   },
   "sinks_baseline_run": false,
   "testnet_hot": 13,
-  "testnet_new": 1,
+  "testnet_new": 0,
   "testnets": {
-   "sepolia": 7,
-   "base-sepolia": 1,
-   "arbitrum-sepolia": 1,
+   "sepolia": 9,
+   "base-sepolia": 0,
+   "arbitrum-sepolia": 0,
    "optimism-sepolia": 0,
    "bsc-testnet": 0,
    "monad-testnet": 0,
@@ -39,52 +39,152 @@
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 0,
-   "polygon-amoy": 2,
+   "megaeth-testnet": 1,
+   "polygon-amoy": 1,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 6,
+  "mints_hot": 5,
   "mints_new": 0,
-  "mints_chains_ok": 18,
+  "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 55
+  "outcome_snapshots": 120
  },
  "tokens": [
   {
-   "score": 71,
+   "score": 77,
    "warnings": [],
    "market": {
-    "network": "solana",
-    "pool": "Di7aTseBoaTtjvGudNDgypH9AvWq4Qzd9CF3XoRPma3Y",
-    "name": "BitJesus / SOL",
-    "token": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-08T01:01:01Z",
-    "liquidity_usd": 28010.8058,
-    "fdv_usd": 180739.587311101,
+    "network": "eth",
+    "pool": "0x477b8e58892cb26c958ae5589c4f2e6660d5572a4924668a3343de785875b07c",
+    "name": "ALM / ETH",
+    "token": "0x557adae8f80af7cddc1bfe5c974bd73e380b3ac9",
+    "dex": "uniswap-v4-ethereum",
+    "created_at": "2026-12-08T12:01:35Z",
+    "liquidity_usd": 40282.0344,
+    "fdv_usd": 310880.11,
     "mcap_usd": null,
-    "vol_24h": 882196.263421554,
-    "buys_24h": 73945,
-    "sells_24h": 44163,
-    "buyers_24h": 6568,
-    "price_chg_24h": 150.465
+    "vol_24h": 136722.674426908,
+    "buys_24h": 435,
+    "sells_24h": 103,
+    "buyers_24h": 370,
+    "price_chg_24h": 5593.965
    },
    "info": {
-    "symbol": "BitJesus",
+    "symbol": "ALM",
     "websites": [
-     "https://bitjesus.space"
+     "https://www.asianlivesmatter.vip"
     ],
-    "twitter": "bitjesusz",
+    "twitter": "AsianALMCoin",
+    "telegram": "AsianALMCoin",
+    "discord": null,
+    "description": "Many flags. One fist. Everyone gets home tonight.\r\n\r\nAsian Lives Matter ($ALM) was born the week New York marched for Jacky Liang Jie Cai, a 42-year-old chef who never made it home from work.\r\n\r\nWe are a community token with a simple stance: a worker on a late train should get home. Many flags, one fist. Chinese, Korean, Filipino, Vietnamese, Indian, Thai, Malaysian, every patch on the fist. No hate thrown back. No silence either.",
+    "gt_score": 55.047619047619044,
+    "holder_count": 375,
+    "top10_pct": 17.763
+   },
+   "security": {
+    "source": "goplus-evm",
+    "ok": true,
+    "honeypot": false,
+    "open_source": true,
+    "proxy": false,
+    "mintable": false,
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "pausable": false,
+    "cannot_sell_all": false,
+    "blacklist": false,
+    "buy_tax": 0.0,
+    "sell_tax": 0.0,
+    "owner": null,
+    "creator_pct": 0.0,
+    "lp_locked_pct": 1.0,
+    "holder_count": "290"
+   }
+  },
+  {
+   "score": 73,
+   "warnings": [],
+   "market": {
+    "network": "eth",
+    "pool": "0x4daf0fb6eacc265342bf5a01e69f26f6284682c99bb337013c987c3e7b5540c7",
+    "name": "MEOWL / ETH",
+    "token": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043",
+    "dex": "uniswap-v4-ethereum",
+    "created_at": "2026-12-08T07:33:23Z",
+    "liquidity_usd": 63580.3321,
+    "fdv_usd": 734989.4617,
+    "mcap_usd": null,
+    "vol_24h": 273570.279666662,
+    "buys_24h": 1045,
+    "sells_24h": 352,
+    "buyers_24h": 599,
+    "price_chg_24h": 50965.242
+   },
+   "info": {
+    "symbol": "MEOWL",
+    "websites": [],
+    "twitter": "MEOWL_MEME",
     "telegram": null,
     "discord": null,
-    "description": "he walked into the wilderness with a wooden staff and a bitcoin on top. 21 million commandments.",
-    "gt_score": 33.376623376623385,
-    "holder_count": 6094,
-    "top10_pct": 22.0397
+    "description": "MEOWL is an ERC-20 token deployed on the Ethereum blockchain. The project is based on the Meowl internet meme, which originated in 2013 as a Photoshop edit created by Weibo user zhumaokele. The meme combines a cat’s face with an owl’s body, typically shown perched on a branch, and has circulated on platforms including Weibo, Reddit, 9GAG, TikTok, and X. The token has a total supply of 1,000,000,000 MEOWL with 18 decimal places. Trading occurs primarily on Uniswap V3 against WETH. The token is an independent meme asset and is not affiliated with other tokens that use the MEOWL name or ticker. According to available on-chain and simulation data, the token has a 0% buy/sell tax and liquidity for the main trading pair has been burned.",
+    "gt_score": 60.12698412698412,
+    "holder_count": 517,
+    "top10_pct": 13.5197
+   },
+   "security": {
+    "source": "goplus-evm",
+    "ok": true,
+    "honeypot": false,
+    "open_source": true,
+    "proxy": false,
+    "mintable": false,
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "pausable": false,
+    "cannot_sell_all": false,
+    "blacklist": false,
+    "buy_tax": 0.0,
+    "sell_tax": 0.0,
+    "owner": null,
+    "creator_pct": 0.0,
+    "lp_locked_pct": 1.0,
+    "holder_count": "512"
+   }
+  },
+  {
+   "score": 69,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "ENvGx8fwtoimw6LpfJdc9YwQ2sN8TxfytqFPx7BX87o6",
+    "name": "GRINDOOR / SOL",
+    "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-08T04:26:28Z",
+    "liquidity_usd": 72793.2828,
+    "fdv_usd": 372596.99964663,
+    "mcap_usd": null,
+    "vol_24h": 2002814.64508713,
+    "buys_24h": 119070,
+    "sells_24h": 64188,
+    "buyers_24h": 10254,
+    "price_chg_24h": 11.353
+   },
+   "info": {
+    "symbol": "GRINDOOR",
+    "websites": [],
+    "twitter": "PVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
+    "telegram": null,
+    "discord": null,
+    "description": "The Grindoor. Online 18 hours a day. The trenches never close, and neither do we. $CUPSEY tribute, not affiliated with @Cupseyy",
+    "gt_score": 51.010714285714286,
+    "holder_count": 6173,
+    "top10_pct": 33.6239
    },
    "security": {
     "source": "goplus-sol",
@@ -97,288 +197,48 @@
    }
   },
   {
-   "score": 71,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "4MDTqV6NgYFtsudiq6uR3d3anmQQzGscU3u82wTuh4D4",
-    "name": "ZAP / SOL",
-    "token": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-07T21:58:28Z",
-    "liquidity_usd": 26355.6032,
-    "fdv_usd": 156938.7498,
-    "mcap_usd": null,
-    "vol_24h": 680082.197425743,
-    "buys_24h": 7899,
-    "sells_24h": 6292,
-    "buyers_24h": 2121,
-    "price_chg_24h": 535.02
-   },
-   "info": {
-    "symbol": "ZAP",
-    "websites": [],
-    "twitter": "solanazaplabs",
-    "telegram": null,
-    "discord": null,
-    "description": "1-send Meteora DLMM liquidity directly inside the Pump.fun app. zero wallet connect, zero leaving the app. send any graduated coin to @zaplp (50/50 spot), @uponlylp (single sided up only), or @wicklp (wide bid ask) to open a position in your own non-custodial on-chain Pinocchio vault. \r\n\r\nbounces a tiny slice back to your wallet: send 50% back to claim SOL fees, send max to close and withdraw. open source on Solana mainnet ",
-    "gt_score": 56.91857142857143,
-    "holder_count": 641,
-    "top10_pct": 28.2951
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  },
-  {
-   "score": 67,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
-    "name": "LIANG / SOL",
-    "token": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-03T01:07:50Z",
-    "liquidity_usd": 41516.2297,
-    "fdv_usd": 318109.202625331,
-    "mcap_usd": null,
-    "vol_24h": 1194571.13555338,
-    "buys_24h": 11442,
-    "sells_24h": 10171,
-    "buyers_24h": 2923,
-    "price_chg_24h": 107.128
-   },
-   "info": {
-    "symbol": "LIANG",
-    "websites": [],
-    "twitter": "Gl1tc8/status/2128264559349911876",
-    "telegram": null,
-    "discord": null,
-    "description": "",
-    "gt_score": 70.64935064935065,
-    "holder_count": 1327,
-    "top10_pct": 26.228
-   },
-   "security": {
-    "source": "goplus-sol",
-    "ok": true,
-    "mintable": false,
-    "freezable": false,
-    "closable": false,
-    "balance_mutable": false,
-    "non_transferable": false
-   }
-  }
- ],
- "new_sinks": [
-  {
-   "chain": "bsc",
-   "address": "0x836b336fca26913176efc45a5a6e5e72cd7bd13b",
-   "inflow_usd": 689141,
-   "block_7d": 136767138,
-   "name": "",
-   "symbol": "",
-   "code_bytes": 21998,
-   "decimals": 0,
-   "total_supply": 0.0,
-   "code_hash": "33b2f1c1fc3777f2",
-   "features": [
-    "erc20",
-    "vault_4626",
-    "public_mint",
-    "pausable"
+   "score": 53,
+   "warnings": [
+    "no_security_data",
+    "chain_without_security_scan"
    ],
-   "kind": "vault"
+   "market": {
+    "network": "bittensor",
+    "pool": "0-135",
+    "name": "SN135 / TAO",
+    "token": "135",
+    "dex": "subnet-tokens",
+    "created_at": "2026-12-08T02:39:36Z",
+    "liquidity_usd": 126684.0967,
+    "fdv_usd": 149987.457612533,
+    "mcap_usd": 149987.457612533,
+    "vol_24h": 129755.638228332,
+    "buys_24h": 141,
+    "sells_24h": 75,
+    "buyers_24h": 42,
+    "price_chg_24h": 171.283
+   },
+   "info": {
+    "symbol": "SN135",
+    "websites": [
+     "https://layer1compute.com"
+    ],
+    "twitter": null,
+    "telegram": null,
+    "discord": "https://discord.com/invite/alecglover",
+    "description": "The physical layer of Bittensor",
+    "gt_score": 50.4390243902439,
+    "holder_count": null,
+    "top10_pct": null
+   },
+   "security": {
+    "source": "none",
+    "ok": false
+   }
   }
  ],
- "new_testnet": [
-  {
-   "testnet": "arbitrum-sepolia",
-   "address": "0x11935f80d8986cc9deeeb97fa0d4c398a2504c81",
-   "users_sample": 26,
-   "txs_sample": 67,
-   "explorer": "https://sepolia.arbiscan.io/address/0x11935f80d8986cc9deeeb97fa0d4c398a2504c81",
-   "chainid": 421614
-  }
- ],
+ "new_sinks": [],
+ "new_testnet": [],
  "new_mints": [],
- "new_protocols": [
-  {
-   "id": "looputo",
-   "name": "Looputo",
-   "url": "https://looputo.xyz",
-   "twitter": "looputo_fi",
-   "category": "Leveraged Farming",
-   "chains": [
-    "Ethereum"
-   ],
-   "tvl": 241301.946935595,
-   "audits": "2",
-   "audit_links": [
-    "https://github.com/looputo-finance/Looputo-Audits/blob/main/2026-07-24-Numen-Cyber-Audit-Report.pdf",
-    "https://github.com/looputo-finance/Looputo-Audits/blob/main/2026-08-04-Certora-Prover-Formal-Verification-Report.pdf",
-    "https://github.com/looputo-finance/Looputo-Audits/blob/main/2026-08-12-Solo-Audit-Report.pdf",
-    "https://github.com/looputo-finance/Looputo-Audits/blob/main/2026-10-21-OffBytes-Audit-Report.pdf",
-    "https://github.com/looputo-finance/Looputo-Audits/blob/main/2026-10-30-OffBytes-Audit-Report.pdf"
-   ],
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Looputo runs automated leveraged ETH loops on Aave V3: pools supply wstETH or weETH and borrow WETH against it, with Liquidation Protection, Negative Carry Protection and a Leverage Peg that keeps leverage at its target.",
-   "listed_at": 1796700464
-  },
-  {
-   "id": "arrow-finance",
-   "name": "Arrow Finance",
-   "url": "",
-   "twitter": null,
-   "category": "CDP",
-   "chains": [
-    "Robinhood Chain"
-   ],
-   "tvl": 233898.7625931673,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": "robinhood:0xf2915d1e3C1B0c769d0c756Ec43F1c1f6c99cD03",
-   "gecko_id": "arrow-2",
-   "description": "Arrow Finance is an overcollateralized CDP protocol on Robinhood Chain. Users deposit tokenized stocks, ETH and stablecoins as collateral to mint aUSD, with Stability Pools and a Peg Stability Module backed by USDG.",
-   "listed_at": 1796684138
-  },
-  {
-   "id": "scallop-scasui",
-   "name": "Scallop scaSUI",
-   "url": "https://app.scallop.io",
-   "twitter": "Scallop_io",
-   "category": "Liquid Staking",
-   "chains": [
-    "Sui"
-   ],
-   "tvl": 62865.129681151215,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": "sui:0xda008a552a2d6a9566fa6204255d55ab32ce00f23e307145dec2644cf83336b2::sca_sui::SCA_SUI",
-   "gecko_id": null,
-   "description": "scaSUI is Scallop's liquid staking token on Sui, built on the SpringSui standard: users stake SUI and receive scaSUI, a liquid receipt token that accrues staking rewards.",
-   "listed_at": 1796684377
-  },
-  {
-   "id": "memetics-finance",
-   "name": "Memetics Finance",
-   "url": "",
-   "twitter": null,
-   "category": "Dexs",
-   "chains": [
-    "Solana"
-   ],
-   "tvl": 15524.101182058406,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Memetics Finance is a constant-product AMM on Solana, forked from Raydium's cp-swap, where anyone can open a pool for any pair. Every swap pays a 1% trade fee, and liquidity providers keep 84% of it.",
-   "listed_at": 1796700185
-  },
-  {
-   "id": "tezex",
-   "name": "TEZEX",
-   "url": "",
-   "twitter": null,
-   "category": "Dexs",
-   "chains": [
-    "Tezos"
-   ],
-   "tvl": 8941.148095751732,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "TEZEX is a decentralized exchange on Tezos offering token swaps and liquidity provision through constant-product pools.",
-   "listed_at": 1796699581
-  },
-  {
-   "id": "arizal-exchange",
-   "name": "Arizal Exchange",
-   "url": "",
-   "twitter": null,
-   "category": "Prediction Market",
-   "chains": [
-    "Arbitrum"
-   ],
-   "tvl": 907.5740337021477,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Arizal Exchange is an order-book prediction market on Arbitrum for BTC and ETH price targets (Perpetual Hit, Hit, Above and Between markets), settled in USDC with no liquidations.",
-   "listed_at": 1796699711
-  },
-  {
-   "id": "asentz",
-   "name": "Asentz",
-   "url": "",
-   "twitter": null,
-   "category": "Liquidity Manager",
-   "chains": [
-    "Base"
-   ],
-   "tvl": 36.08777018667841,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Asentz is a USDC vault on Base that deploys deposits into Aerodrome Slipstream and Uniswap V3 concentrated-liquidity positions and rebalances them automatically.",
-   "listed_at": 1796698742
-  },
-  {
-   "id": "pangolin-aggregator",
-   "name": "Pangolin Aggregator",
-   "url": "https://www.pangolin.exchange/swap",
-   "twitter": "pangolindex",
-   "category": "DEX Aggregator",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": "avax:0x60781C2586D68229fde47564546784ab3fACA982",
-   "gecko_id": null,
-   "description": "Pangolin's swap aggregator on Avalanche, which compares routes across Pangolin V2/V3 pools and third-party aggregators and sends each swap along the best-priced one.",
-   "listed_at": 1796698919
-  },
-  {
-   "id": "hypredict",
-   "name": "Hypredict",
-   "url": "https://www.hypredict.app",
-   "twitter": "hypredictapp",
-   "category": "Interface",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "A trading frontend for Hyperliquid's HIP-4 outcome markets: orders are signed in the trader's own wallet and executed by Hyperliquid, with collateral staying in the trader's Hyperliquid account.",
-   "listed_at": 1796700605
-  },
-  {
-   "id": "deadstock",
-   "name": "Deadstock",
-   "url": "https://deadstock.gg",
-   "twitter": "deadstock_app",
-   "category": "Physical TCG",
-   "chains": [],
-   "tvl": null,
-   "audits": "0",
-   "audit_links": null,
-   "token_address": null,
-   "gecko_id": null,
-   "description": "Deadstock is a multichain platform from Japan to collect, sell, trade and redeem graded physical trading cards: users open card packs, sell cards back to the platform or redeem them for delivery.",
-   "listed_at": 1796703469
-  }
- ]
+ "new_protocols": []
 }
