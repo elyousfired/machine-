@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-08T20:25:40Z",
+ "generated_at": "2026-12-09T05:44:39Z",
  "stats": {
-  "pools": 338,
-  "new": 835,
-  "market_pass": 10,
-  "shortlisted": 4,
-  "young_rechecked": 614,
-  "young_promoted": 5,
+  "pools": 341,
+  "new": 845,
+  "market_pass": 12,
+  "shortlisted": 5,
+  "young_rechecked": 616,
+  "young_promoted": 1,
   "networks": 222,
   "networks_scanned": 30,
-  "sinks_noise_dropped": 10,
-  "sinks_checked": 232,
-  "new_sinks": 0,
+  "sinks_noise_dropped": 11,
+  "sinks_checked": 245,
+  "new_sinks": 5,
   "onchain_hours": {
    "eth": 4.0,
-   "base": 3.89,
+   "base": 4.0,
    "arbitrum": 0.01,
-   "bsc": 1.72
+   "bsc": 2.61
   },
   "sinks_baseline_run": false,
-  "testnet_hot": 13,
+  "testnet_hot": 15,
   "testnet_new": 0,
   "testnets": {
    "sepolia": 9,
-   "base-sepolia": 0,
-   "arbitrum-sepolia": 0,
+   "base-sepolia": 1,
+   "arbitrum-sepolia": 1,
    "optimism-sepolia": 0,
    "bsc-testnet": 0,
    "monad-testnet": 0,
@@ -35,156 +35,56 @@
    "zksync-sepolia": 0,
    "mantle-sepolia": 1,
    "blast-sepolia": "fail",
-   "ink-sepolia": 0,
+   "ink-sepolia": "fail",
    "berachain-bepolia": 0,
    "abstract-testnet": 0,
    "sonic-testnet": "fail",
-   "megaeth-testnet": 1,
-   "polygon-amoy": 1,
+   "megaeth-testnet": 0,
+   "polygon-amoy": 2,
    "avalanche-fuji": 0,
    "sui-testnet": "fail",
    "aptos-testnet": 0,
    "solana-devnet": 0,
    "solana-testnet": 0
   },
-  "mints_hot": 5,
-  "mints_new": 0,
+  "mints_hot": 10,
+  "mints_new": 3,
   "mints_chains_ok": 19,
   "mints_chains": 38,
-  "outcome_snapshots": 120
+  "outcome_snapshots": 63
  },
  "tokens": [
   {
-   "score": 77,
+   "score": 85,
    "warnings": [],
    "market": {
-    "network": "eth",
-    "pool": "0x477b8e58892cb26c958ae5589c4f2e6660d5572a4924668a3343de785875b07c",
-    "name": "ALM / ETH",
-    "token": "0x557adae8f80af7cddc1bfe5c974bd73e380b3ac9",
-    "dex": "uniswap-v4-ethereum",
-    "created_at": "2026-12-08T12:01:35Z",
-    "liquidity_usd": 40282.0344,
-    "fdv_usd": 310880.11,
+    "network": "solana",
+    "pool": "HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad",
+    "name": "ALM / SOL",
+    "token": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-08T21:33:22Z",
+    "liquidity_usd": 231912.8921,
+    "fdv_usd": 765248.479579146,
     "mcap_usd": null,
-    "vol_24h": 136722.674426908,
-    "buys_24h": 435,
-    "sells_24h": 103,
-    "buyers_24h": 370,
-    "price_chg_24h": 5593.965
+    "vol_24h": 2425804.67278622,
+    "buys_24h": 67556,
+    "sells_24h": 17594,
+    "buyers_24h": 10225,
+    "price_chg_24h": 741.594
    },
    "info": {
     "symbol": "ALM",
     "websites": [
-     "https://www.asianlivesmatter.vip"
+     "https://asianlivesmatter.live"
     ],
-    "twitter": "AsianALMCoin",
-    "telegram": "AsianALMCoin",
+    "twitter": "ALMCoinX",
+    "telegram": "almcoin_channel",
     "discord": null,
-    "description": "Many flags. One fist. Everyone gets home tonight.\r\n\r\nAsian Lives Matter ($ALM) was born the week New York marched for Jacky Liang Jie Cai, a 42-year-old chef who never made it home from work.\r\n\r\nWe are a community token with a simple stance: a worker on a late train should get home. Many flags, one fist. Chinese, Korean, Filipino, Vietnamese, Indian, Thai, Malaysian, every patch on the fist. No hate thrown back. No silence either.",
-    "gt_score": 55.047619047619044,
-    "holder_count": 375,
-    "top10_pct": 17.763
-   },
-   "security": {
-    "source": "goplus-evm",
-    "ok": true,
-    "honeypot": false,
-    "open_source": true,
-    "proxy": false,
-    "mintable": false,
-    "hidden_owner": false,
-    "take_back_ownership": false,
-    "pausable": false,
-    "cannot_sell_all": false,
-    "blacklist": false,
-    "buy_tax": 0.0,
-    "sell_tax": 0.0,
-    "owner": null,
-    "creator_pct": 0.0,
-    "lp_locked_pct": 1.0,
-    "holder_count": "290"
-   }
-  },
-  {
-   "score": 73,
-   "warnings": [],
-   "market": {
-    "network": "eth",
-    "pool": "0x4daf0fb6eacc265342bf5a01e69f26f6284682c99bb337013c987c3e7b5540c7",
-    "name": "MEOWL / ETH",
-    "token": "0xa57b836bf7a8a0fbcccbfca6a8ca38fbbae5e043",
-    "dex": "uniswap-v4-ethereum",
-    "created_at": "2026-12-08T07:33:23Z",
-    "liquidity_usd": 63580.3321,
-    "fdv_usd": 734989.4617,
-    "mcap_usd": null,
-    "vol_24h": 273570.279666662,
-    "buys_24h": 1045,
-    "sells_24h": 352,
-    "buyers_24h": 599,
-    "price_chg_24h": 50965.242
-   },
-   "info": {
-    "symbol": "MEOWL",
-    "websites": [],
-    "twitter": "MEOWL_MEME",
-    "telegram": null,
-    "discord": null,
-    "description": "MEOWL is an ERC-20 token deployed on the Ethereum blockchain. The project is based on the Meowl internet meme, which originated in 2013 as a Photoshop edit created by Weibo user zhumaokele. The meme combines a cat’s face with an owl’s body, typically shown perched on a branch, and has circulated on platforms including Weibo, Reddit, 9GAG, TikTok, and X. The token has a total supply of 1,000,000,000 MEOWL with 18 decimal places. Trading occurs primarily on Uniswap V3 against WETH. The token is an independent meme asset and is not affiliated with other tokens that use the MEOWL name or ticker. According to available on-chain and simulation data, the token has a 0% buy/sell tax and liquidity for the main trading pair has been burned.",
-    "gt_score": 60.12698412698412,
-    "holder_count": 517,
-    "top10_pct": 13.5197
-   },
-   "security": {
-    "source": "goplus-evm",
-    "ok": true,
-    "honeypot": false,
-    "open_source": true,
-    "proxy": false,
-    "mintable": false,
-    "hidden_owner": false,
-    "take_back_ownership": false,
-    "pausable": false,
-    "cannot_sell_all": false,
-    "blacklist": false,
-    "buy_tax": 0.0,
-    "sell_tax": 0.0,
-    "owner": null,
-    "creator_pct": 0.0,
-    "lp_locked_pct": 1.0,
-    "holder_count": "512"
-   }
-  },
-  {
-   "score": 69,
-   "warnings": [],
-   "market": {
-    "network": "solana",
-    "pool": "ENvGx8fwtoimw6LpfJdc9YwQ2sN8TxfytqFPx7BX87o6",
-    "name": "GRINDOOR / SOL",
-    "token": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
-    "dex": "pumpswap",
-    "created_at": "2026-12-08T04:26:28Z",
-    "liquidity_usd": 72793.2828,
-    "fdv_usd": 372596.99964663,
-    "mcap_usd": null,
-    "vol_24h": 2002814.64508713,
-    "buys_24h": 119070,
-    "sells_24h": 64188,
-    "buyers_24h": 10254,
-    "price_chg_24h": 11.353
-   },
-   "info": {
-    "symbol": "GRINDOOR",
-    "websites": [],
-    "twitter": "PVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-    "telegram": null,
-    "discord": null,
-    "description": "The Grindoor. Online 18 hours a day. The trenches never close, and neither do we. $CUPSEY tribute, not affiliated with @Cupseyy",
-    "gt_score": 51.010714285714286,
-    "holder_count": 6173,
-    "top10_pct": 33.6239
+    "description": "stand together. hold together. we are a powerful people and we rise as one ✊",
+    "gt_score": 72.83389610389611,
+    "holder_count": 7149,
+    "top10_pct": 36.8684
    },
    "security": {
     "source": "goplus-sol",
@@ -197,48 +97,367 @@
    }
   },
   {
-   "score": 53,
-   "warnings": [
-    "no_security_data",
-    "chain_without_security_scan"
-   ],
+   "score": 79,
+   "warnings": [],
    "market": {
-    "network": "bittensor",
-    "pool": "0-135",
-    "name": "SN135 / TAO",
-    "token": "135",
-    "dex": "subnet-tokens",
-    "created_at": "2026-12-08T02:39:36Z",
-    "liquidity_usd": 126684.0967,
-    "fdv_usd": 149987.457612533,
-    "mcap_usd": 149987.457612533,
-    "vol_24h": 129755.638228332,
-    "buys_24h": 141,
-    "sells_24h": 75,
-    "buyers_24h": 42,
-    "price_chg_24h": 171.283
+    "network": "eth",
+    "pool": "0xaf75155dead30e89e2815d9594e7ce95e3b3bdaa3f4a8b58d712b045d9f3d736",
+    "name": "PQPEPE / ETH",
+    "token": "0xcd755eb974e0f4aa4d675e69d2ea750079ac6284",
+    "dex": "uniswap-v4-ethereum",
+    "created_at": "2026-12-08T16:57:11Z",
+    "liquidity_usd": 80096.4514,
+    "fdv_usd": 1131841.287,
+    "mcap_usd": null,
+    "vol_24h": 424154.626142582,
+    "buys_24h": 1145,
+    "sells_24h": 261,
+    "buyers_24h": 368,
+    "price_chg_24h": 28203.078
    },
    "info": {
-    "symbol": "SN135",
+    "symbol": "PQPEPE",
     "websites": [
-     "https://layer1compute.com"
+     "https://www.postquantumpepe.vip"
     ],
-    "twitter": null,
+    "twitter": "PQpepeCoin",
+    "telegram": "PQpepeCoin",
+    "discord": null,
+    "description": "The frog that survives Q‑Day. Hash-based heart, lattice shades, and a quantum roadmap Vitalik already wrote. $PQPEPE on Ethereum.\r\n\r\nVitalik has been warning about quantum computers for years. Elliptic curves fall to Shor. Hashes do not. Every Ethereum key that has ever signed a transaction has shown its public key to the world, and on Q‑Day a big enough machine turns that public key back into the private one.\r\n\r\nSo the roadmap moved. Hash-based signatures for validators. STARKs instead of pairings. Native account abstraction so any wallet can swap in a quantum-safe signature. A recovery hard fork, sketched back in 2024, in case the machines arrive early.\r\n\r\nSomewhere between the strawmap and the 3 AM research threads, a frog read all of it and took it personally. Post-Quantum Pepe signs with hashes, keeps fresh addresses, and never reuses a key. The shades are a lattice. The heart is a hash. When Vitalik said the lean signatures would be hash-only, the frog was already there.\r\n\r\n$PQPEPE is a meme in superposition: half joke, half migration plan. Observe it and it collapses into a coin on Ethereum.",
+    "gt_score": 60.12698412698412,
+    "holder_count": 369,
+    "top10_pct": 16.6848
+   },
+   "security": {
+    "source": "goplus-evm",
+    "ok": true,
+    "honeypot": false,
+    "open_source": true,
+    "proxy": false,
+    "mintable": false,
+    "hidden_owner": false,
+    "take_back_ownership": false,
+    "pausable": false,
+    "cannot_sell_all": false,
+    "blacklist": false,
+    "buy_tax": 0.0,
+    "sell_tax": 0.0,
+    "owner": null,
+    "creator_pct": 0.0,
+    "lp_locked_pct": 1.0,
+    "holder_count": "372"
+   }
+  },
+  {
+   "score": 72,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+    "name": "BITCAT / SOL",
+    "token": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-08T22:31:30Z",
+    "liquidity_usd": 45595.5397,
+    "fdv_usd": 449812.869108439,
+    "mcap_usd": null,
+    "vol_24h": 1146938.91789802,
+    "buys_24h": 56587,
+    "sells_24h": 18329,
+    "buyers_24h": 4937,
+    "price_chg_24h": 64.237
+   },
+   "info": {
+    "symbol": "BITCAT",
+    "websites": [
+     "https://www.bitcatsol.site"
+    ],
+    "twitter": "dyorbitcat",
     "telegram": null,
-    "discord": "https://discord.com/invite/alecglover",
-    "description": "The physical layer of Bittensor",
-    "gt_score": 50.4390243902439,
+    "discord": null,
+    "description": "Gather 'round, Dogs, Cats, and Frogs\nOne meme to rule them all, one cat to make 'em lol!",
+    "gt_score": 74.54545454545455,
+    "holder_count": 3990,
+    "top10_pct": 7.5413
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 71,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+    "name": "RUMORS / SOL",
+    "token": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+    "dex": "pumpswap",
+    "created_at": "2026-12-08T21:46:55Z",
+    "liquidity_usd": 26738.2566,
+    "fdv_usd": 126834.60919143,
+    "mcap_usd": null,
+    "vol_24h": 2846305.99153918,
+    "buys_24h": 41276,
+    "sells_24h": 34361,
+    "buyers_24h": 8301,
+    "price_chg_24h": 426.614
+   },
+   "info": {
+    "symbol": "RUMORS",
+    "websites": [
+     "https://x.com/search?q=hearing%2520rumors&src=recent_search_click&f=live"
+    ],
+    "twitter": "esotericpigeon/status/2130418147664752658",
+    "telegram": null,
+    "discord": null,
+    "description": "Deployed using https://j7tracker.io",
+    "gt_score": 71.94805194805195,
+    "holder_count": 2565,
+    "top10_pct": 25.7297
+   },
+   "security": {
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
+   }
+  },
+  {
+   "score": 63,
+   "warnings": [],
+   "market": {
+    "network": "solana",
+    "pool": "2YcmaZqozhLBQ557NhhRLpsvvHsx2u6FRhqxQTJC2U7g",
+    "name": "STRN / SOL",
+    "token": "8kLTq9cdTx9gfUSGQqEmKY5L8326D8mmQL5HrZEqGii9",
+    "dex": "pumpswap",
+    "created_at": "2026-12-09T05:51:37Z",
+    "liquidity_usd": 137372.4154,
+    "fdv_usd": 71953.52752,
+    "mcap_usd": null,
+    "vol_24h": 29513.7975726715,
+    "buys_24h": 84,
+    "sells_24h": 37,
+    "buyers_24h": 51,
+    "price_chg_24h": 4.79
+   },
+   "info": {
+    "symbol": "STRN",
+    "websites": [],
+    "twitter": "BinanceWallet/status/2130165765919912102",
+    "telegram": null,
+    "discord": null,
+    "description": "STRN",
+    "gt_score": 66.5974025974026,
     "holder_count": null,
     "top10_pct": null
    },
    "security": {
-    "source": "none",
-    "ok": false
+    "source": "goplus-sol",
+    "ok": true,
+    "mintable": false,
+    "freezable": false,
+    "closable": false,
+    "balance_mutable": false,
+    "non_transferable": false
    }
   }
  ],
- "new_sinks": [],
+ "new_sinks": [
+  {
+   "chain": "eth",
+   "address": "0x0854c79ec9600fd1d02caa14ef0527f93bb5e4cc",
+   "inflow_usd": 12741595,
+   "block_7d": 26540511,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 11784,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "dcecb7fd504f509c",
+   "features": [
+    "vault_4626"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0x36cfe1568461e499391ef0a555300f1ae2da2439",
+   "inflow_usd": 6375800,
+   "block_7d": 26540511,
+   "name": "Api3 dCOMP USDC",
+   "symbol": "Api3-dCOMP-USDC",
+   "code_bytes": 21808,
+   "decimals": 18,
+   "total_supply": 3379619.8612781283,
+   "code_hash": "80c0341311dfa607",
+   "features": [
+    "erc20",
+    "vault_4626",
+    "owner"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "eth",
+   "address": "0x8eed5e28216c0bc6f817df40ae6ca11c2294cc1c",
+   "inflow_usd": 4235930,
+   "block_7d": 26540511,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 8037,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "bee137c45eb49e19",
+   "features": [
+    "owner"
+   ],
+   "kind": "other"
+  },
+  {
+   "chain": "eth",
+   "address": "0x4498fb9e2f60bbcea0e1702847ec0f1668011d71",
+   "inflow_usd": 3807634,
+   "block_7d": 26540511,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 11784,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "code_hash": "b1e17ed75d02e223",
+   "features": [
+    "vault_4626"
+   ],
+   "kind": "vault"
+  },
+  {
+   "chain": "arbitrum",
+   "address": "0x12cecfc7ca3be747553590b12b0315ea3b4e8b92",
+   "inflow_usd": 250033,
+   "block_7d": 529697941,
+   "name": "",
+   "symbol": "",
+   "code_bytes": 1528,
+   "decimals": 0,
+   "total_supply": 0.0,
+   "proxy_impl": "0xa6401e8a3eb95a58092e5a7cdf3a9d58ee471104",
+   "code_hash": "a5d7efaa7a5cd1a6",
+   "features": [
+    "erc20",
+    "vault_4626"
+   ],
+   "kind": "vault"
+  }
+ ],
  "new_testnet": [],
- "new_mints": [],
- "new_protocols": []
+ "new_mints": [
+  {
+   "chain": "ink",
+   "address": "0x80ccdefdd15c2c0965b638ea2d8120dc637bb475",
+   "mints": 1046,
+   "recipients": 210,
+   "std": "erc721",
+   "block_7d": 62693044,
+   "name": "MoonCats Collection",
+   "symbol": "MCC",
+   "code_bytes": 45,
+   "decimals": 0,
+   "total_supply": 1046.0,
+   "clone": true,
+   "proxy_impl": "0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a",
+   "code_hash": "47ae1ed82b5362ea",
+   "features": [
+    "erc20",
+    "erc721",
+    "owner"
+   ],
+   "kind": "nft"
+  },
+  {
+   "chain": "ink",
+   "address": "0x5e7536d7f588d7bbb6baa582ab36769bd341b643",
+   "mints": 1516,
+   "recipients": 94,
+   "std": "erc721",
+   "block_7d": 62693044,
+   "name": "Alxsandr Gold",
+   "symbol": "King",
+   "code_bytes": 45,
+   "decimals": 0,
+   "total_supply": 1516.0,
+   "clone": true,
+   "proxy_impl": "0x09a26fc8fcef18192e267d7a6da9dfb4be81dd6a",
+   "code_hash": "47ae1ed82b5362ea",
+   "features": [
+    "erc20",
+    "erc721",
+    "owner"
+   ],
+   "kind": "nft"
+  },
+  {
+   "chain": "megaeth-testnet",
+   "address": "0x210a4dc4d11fd8f8e9830eb5abd6f4bdd1330552",
+   "mints": 120,
+   "recipients": 120,
+   "std": "erc20",
+   "block_7d": 36481091,
+   "name": "Tether USD (local)",
+   "symbol": "USDT",
+   "code_bytes": 2329,
+   "decimals": 6,
+   "total_supply": 38400000.0,
+   "code_hash": "8c49de3f17bd1d71",
+   "features": [
+    "erc20",
+    "public_mint",
+    "owner"
+   ],
+   "kind": "token_public_mint"
+  }
+ ],
+ "new_protocols": [
+  {
+   "id": "decay",
+   "name": "decay",
+   "url": "",
+   "twitter": "pathdecay",
+   "category": "Derivatives",
+   "chains": [
+    "Elysium Kinetiq"
+   ],
+   "tvl": 759.896944038,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": "elysium:0xe0dd37c58bcc44ea9d61ce4428de8caec06615ba",
+   "gecko_id": null,
+   "description": "decay offers weekly 3x volatility-decay vaults on Elysium. Depositors take the DECAY or TREND side in paired USDC pools, settled from daily Hyperliquid mark prices relayed through HyperEVM.",
+   "listed_at": 1796790088
+  },
+  {
+   "id": "l2pass",
+   "name": "L2Pass",
+   "url": "",
+   "twitter": "L2_Pass",
+   "category": "Bridge Aggregator",
+   "chains": [],
+   "tvl": null,
+   "audits": "0",
+   "audit_links": null,
+   "token_address": null,
+   "gecko_id": null,
+   "description": "L2Pass is a non-custodial cross-chain swap service and Swap API for stablecoins and major assets, including native BTC and ZEC. It also offers optional private swaps with no account or KYC.",
+   "listed_at": 1796776923
+  }
+ ]
 }
